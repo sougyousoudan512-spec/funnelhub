@@ -1,0 +1,203 @@
+:root{
+  --paper:#F1F2EF;--surface:#FFFFFF;--ink:#1C1F1D;--muted:#58605B;--rule:#D3D8D3;
+  --green:#1F4A39;--on-green:#F4F6F2;--brass:#A8853A;--signal:#C9A24A;--signal-ink:#1C1F1D;--link:#1F5E46;--soft:#E7EAE5;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#111412;--surface:#191E1B;--ink:#E6E9E6;--muted:#A4ADA7;--rule:#2C3430;--green:#244F3E;--on-green:#EEF2EE;--brass:#CFAE66;--signal:#CFAE66;--signal-ink:#161916;--link:#8CC7AA;--soft:#202723;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#111412;--surface:#191E1B;--ink:#E6E9E6;--muted:#A4ADA7;--rule:#2C3430;--green:#244F3E;--on-green:#EEF2EE;--brass:#CFAE66;--signal:#CFAE66;--signal-ink:#161916;--link:#8CC7AA;--soft:#202723;color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"BIZ UDPGothic","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;
+  font-size:17px;line-height:1.85;letter-spacing:.02em}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+img{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.read{max-width:44em}
+
+/* header */
+.site-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-head .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:1rem;line-height:1.3}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:.75rem}
+.nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-size:.9rem}
+.nav a{color:var(--ink);text-decoration:none;padding:6px 0}
+.nav a:hover{text-decoration:underline}
+.nav .cta-mini{background:var(--ink);color:var(--paper);padding:6px 14px;border-radius:3px}
+@media (max-width:720px){.nav{margin-left:0;width:100%;padding-bottom:8px;overflow-x:auto;flex-wrap:nowrap}.nav a{white-space:nowrap}}
+
+/* trade code badge (許可票の略号) */
+.code{display:inline-grid;place-items:center;width:2.3em;height:2.3em;border:2px solid var(--ink);font-weight:700;font-size:1.05rem;line-height:1;flex:none;background:var(--surface)}
+.code.lg{width:3.2em;height:3.2em;font-size:1.4rem}
+
+/* hero */
+.hero{padding:56px 0 48px;border-bottom:1px solid var(--rule)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+@media (max-width:880px){.hero-grid{grid-template-columns:1fr;gap:32px}}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.35;margin:0 0 20px;letter-spacing:.01em}
+.hero .codes{display:flex;gap:8px;margin-bottom:24px}
+.hero p.lead{font-size:1.05rem;color:var(--muted);margin:0 0 24px;max-width:34em}
+.area{font-size:.9rem;border-left:4px solid var(--signal);padding:4px 0 4px 12px;margin:0}
+
+/* judge tool */
+.judge{background:var(--surface);border:2px solid var(--ink);padding:24px}
+.judge h2{font-size:1.15rem;margin:0 0 4px}
+.judge .hint{color:var(--muted);font-size:.88rem;margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:.9rem;line-height:1.4;text-align:left;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:3px;padding:8px 12px;cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--signal);color:var(--signal-ink);border-color:var(--signal);font-weight:700}
+.result{margin-top:18px;border-top:1px dashed var(--rule);padding-top:16px;min-height:3em}
+.result .row{display:flex;gap:14px;align-items:flex-start}
+.result strong{font-size:1.1rem}
+.result p{margin:4px 0 0;font-size:.92rem}
+.result .empty{color:var(--muted);font-size:.9rem}
+
+/* sections */
+section.block{padding:56px 0;border-bottom:1px solid var(--rule)}
+section.block h2{font-size:clamp(1.35rem,2.6vw,1.75rem);line-height:1.45;margin:0 0 8px}
+section.block > .wrap > p.sub{color:var(--muted);margin:0 0 28px;max-width:40em}
+.trades{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0;border-top:1px solid var(--rule)}
+.trade{display:flex;gap:16px;padding:20px 8px 20px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.trade:hover h3{text-decoration:underline}
+.trade h3{margin:0;font-size:1.08rem}
+.trade p{margin:4px 0 0;font-size:.9rem;color:var(--muted);line-height:1.7}
+.lines{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
+.lines li{border-bottom:1px solid var(--rule)}
+.lines a{display:block;padding:16px 0;text-decoration:none;color:var(--ink)}
+.lines a:hover span{text-decoration:underline}
+.lines small{display:block;color:var(--muted);font-size:.85rem}
+
+/* article */
+.crumbs{font-size:.82rem;color:var(--muted);padding:20px 0 0}
+.crumbs a{color:var(--muted)}
+.article{padding:24px 0 64px}
+.article h1{font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.45;margin:8px 0 12px}
+.meta{font-size:.82rem;color:var(--muted);margin:0 0 28px}
+.answer{background:var(--surface);border-left:6px solid var(--signal);padding:18px 22px;margin:0 0 36px}
+.answer p{margin:0}
+.answer p + p{margin-top:8px}
+.article h2{font-size:1.3rem;line-height:1.5;margin:48px 0 12px;padding-top:12px;border-top:2px solid var(--ink)}
+.article h3{font-size:1.08rem;margin:28px 0 8px}
+.article p,.article li{max-width:44em}
+.article ul,.article ol{padding-left:1.4em}
+.article li{margin:4px 0}
+table.t{border-collapse:collapse;width:100%;font-size:.92rem;background:var(--surface)}
+.t-wrap{overflow-x:auto;margin:12px 0}
+table.t th,table.t td{border:1px solid var(--rule);padding:10px 12px;text-align:left;vertical-align:top}
+table.t th{background:var(--soft);white-space:nowrap}
+.note{font-size:.88rem;color:var(--muted)}
+.sources{font-size:.88rem}
+.sources li{word-break:break-all}
+.author{display:flex;gap:16px;align-items:flex-start;background:var(--surface);border:1px solid var(--rule);padding:18px;margin-top:40px}
+.author .ph{width:64px;height:64px;flex:none;background:var(--soft);display:grid;place-items:center;font-size:.7rem;color:var(--muted)}
+.author p{margin:0;font-size:.9rem}
+details.faq{border-bottom:1px solid var(--rule);padding:4px 0}
+details.faq summary{cursor:pointer;font-weight:700;padding:10px 0}
+details.faq p{margin:0 0 12px}
+
+/* CTA */
+.cta{background:var(--ink);color:var(--paper);padding:48px 0}
+.cta h2{margin:0 0 8px;font-size:1.4rem}
+.cta p{margin:0 0 20px;color:inherit;opacity:.85}
+.btn{display:inline-block;font:inherit;font-weight:700;background:var(--signal);color:var(--signal-ink);text-decoration:none;padding:12px 22px;border:0;border-radius:3px;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* forms / wizard */
+.step{background:var(--surface);border:1px solid var(--rule);padding:20px;margin:0 0 16px}
+.step h3{margin:0 0 12px;font-size:1.02rem}
+.verdict{border:2px solid var(--ink);background:var(--surface);padding:20px;margin-top:20px}
+.verdict h3{margin:0 0 8px}
+.check{list-style:none;padding:0;margin:8px 0}
+.check li{padding:6px 0;border-bottom:1px solid var(--rule)}
+.ok::before{content:"〇 ";font-weight:700}
+.ng::before{content:"× ";font-weight:700}
+.q::before{content:"△ ";font-weight:700}
+label.f{display:block;font-weight:700;margin:16px 0 6px;font-size:.92rem}
+input.f,select.f,textarea.f{width:100%;font:inherit;padding:10px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px}
+.price td:last-child{white-space:nowrap}
+
+.site-foot{padding:40px 0;font-size:.85rem;color:var(--muted)}
+.site-foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.site-foot a{color:var(--muted)}
+.site-foot ul{list-style:none;padding:0;margin:0}
+.placeholder{background:var(--signal);color:var(--signal-ink);padding:0 4px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* ===== 許可票デザイン（v2） ===== */
+h1,h2,.brand,.kyoka{font-family:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho","YuMincho",serif}
+h1{font-weight:800;letter-spacing:.03em}
+section.block h2,.article h2,.cta h2{font-weight:800}
+.site-head{background:var(--green);border-bottom:3px solid var(--brass)}
+body::before{background:var(--green)}
+.brand{color:var(--on-green);font-weight:700;font-size:1.05rem}
+.brand small{color:var(--on-green);opacity:.75;font-family:"BIZ UDPGothic",sans-serif}
+.nav a{color:var(--on-green)}
+.nav .cta-mini{background:var(--brass);color:#161916;font-weight:700}
+.code{border:0;background:var(--green);color:var(--on-green);font-family:"Shippori Mincho B1",serif;font-weight:800}
+.hero{padding:64px 0 40px;border-bottom:0}
+.hero-grid{grid-template-columns:1fr minmax(320px,440px);gap:56px;align-items:center}
+.hero .codes{display:none}
+.hero h1{font-size:clamp(1.75rem,4vw,2.65rem);line-height:1.45}
+.area{border-left-color:var(--brass)}
+
+/* 許可票 */
+.kyoka{background:var(--surface);border:6px double var(--brass);padding:18px 18px 14px;box-shadow:0 1px 0 var(--rule)}
+.kyoka .kt{text-align:center;font-size:1.15rem;font-weight:800;letter-spacing:.5em;margin:0 0 12px;padding-left:.5em}
+.kyoka table{width:100%;border-collapse:collapse;font-size:.88rem}
+.kyoka th,.kyoka td{border:1px solid var(--ink);padding:7px 10px;text-align:left;vertical-align:middle}
+.kyoka th{width:42%;font-weight:600;line-height:1.5}
+.kyoka td{font-family:"BIZ UDPGothic",sans-serif}
+.kyoka td.slot{font-weight:700;font-size:1rem;color:var(--green)}
+.kyoka td.slot.empty{color:var(--muted);font-weight:400;font-size:.85rem}
+.kyoka td.slot.filled{background:color-mix(in srgb,var(--brass) 18%,transparent)}
+.kyoka .sample{font-family:"BIZ UDPGothic",sans-serif;font-size:.72rem;color:var(--muted);text-align:right;margin:8px 0 0}
+
+/* 判定バンド */
+.judge-band{background:var(--soft);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:32px 0}
+.judge{background:transparent;border:0;padding:0}
+.judge h2{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weight:800}
+.chip{background:var(--surface)}
+.chip[aria-pressed="true"]{background:var(--green);color:var(--on-green);border-color:var(--green)}
+.result{border-top:0;padding-top:4px;max-width:46em}
+section.block h2{padding-left:14px;border-left:6px solid var(--green)}
+.article h2{border-top:0;padding-top:0;padding-left:14px;border-left:6px solid var(--green)}
+.answer{border-left-color:var(--brass)}
+.cta{background:var(--green);color:var(--on-green)}
+.btn{background:var(--brass);color:#161916}
+.verdict{border-color:var(--green)}
+.placeholder{background:transparent;color:inherit;border-bottom:2px dashed var(--brass);padding:0 2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:var(--brass)}
+@media (max-width:880px){.hero-grid{grid-template-columns:1fr;gap:32px}.hero{padding:40px 0 32px}}
+@media (max-width:420px){.kyoka{padding:12px 10px 10px}.kyoka th,.kyoka td{padding:6px 7px;font-size:.82rem}.kyoka .kt{letter-spacing:.3em}}
+/* 3つの答え */
+.answers{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--green);border-bottom:1px solid var(--rule)}
+@media (max-width:760px){.answers{grid-template-columns:1fr}}
+.answers > div{padding:22px 20px 22px 0}
+.answers > div + div{padding-left:20px;border-left:1px solid var(--rule)}
+@media (max-width:760px){.answers > div + div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}}
+.answers h3{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:1.05rem;margin:0 0 6px}
+.answers .big{font-size:1.5rem;font-weight:700;line-height:1.3;margin:0 0 6px;color:var(--green)}
+.answers p{margin:0;font-size:.9rem;color:var(--muted)}
+/* 記入例 */
+.form-sample{background:var(--surface);border:1px solid var(--ink);padding:16px;margin:16px 0}
+.form-sample .ft{text-align:center;font-family:"Shippori Mincho B1",serif;font-weight:800;letter-spacing:.3em;margin:0 0 10px}
+.form-sample p{font-size:.88rem;margin:4px 0}
+/* 補助金一覧 */
+.subsidy td:nth-child(4){min-width:11em}
+.left{display:inline-block;font-size:.8rem;font-weight:700;padding:1px 8px;border-radius:2px;margin-top:4px;background:var(--green);color:var(--on-green)}
+.left.soon{background:var(--brass);color:#161916}
+.left.closed{background:var(--soft);color:var(--muted)}
+
+.author img.ph{width:96px;height:96px;object-fit:cover;border-radius:50%;padding:0;background:none}

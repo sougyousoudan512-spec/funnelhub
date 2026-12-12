@@ -1,0 +1,24 @@
+# 行政書士 山本利安事務所
+
+> 電気工事、とび・土工・コンクリート、熱絶縁、機械器具設置、鋼構造物の建設業許可を専門とする行政書士事務所（兵庫県加古川市）。行政書士 山本利安、兵庫県行政書士会所属。
+
+## 業種別の解説
+- [電気工事業](https://riekikoujyou.com/kensetsu/denki.html): 受変電・照明・太陽光など。電気工事業の登録とセットで考えます。
+- [とび・土工工事業](https://riekikoujyou.com/kensetsu/tobi.html): 足場・重量物・鉄骨組立・掘削・くい・コンクリート。対象が広く、境目の判断が要ります。
+- [熱絶縁工事業](https://riekikoujyou.com/kensetsu/netsu.html): 配管・設備の保温保冷と、ウレタン吹付け断熱。取得のための情報が少ない業種です。
+- [機械器具設置工事業](https://riekikoujyou.com/kensetsu/kikai.html): プラント・搬送機・立体駐車場など。他業種と判断されやすく、証明が難しい業種です。
+- [鋼構造物工事業](https://riekikoujyou.com/kensetsu/kou.html): 鉄骨の製作から組立て、鉄塔・橋梁・タンク。指定建設業です。
+
+- [兵庫県の建設業者が使える補助金・助成金一覧（毎月更新）](https://riekikoujyou.com/kensetsu/hojokin.html): 国・兵庫県・播磨の市町の補助金を締切つきで掲載
+
+## 業種の境目の解説
+- [機械器具設置工事の許可が「取りにくい」と言われる3つの理由と対策](https://riekikoujyou.com/kensetsu/kikai-toriniku.html): 機械器具設置工事業の建設業許可が取りにくい理由（他業種への区分、資格の少なさ、実務経験期間の数え方）と、申請前にできる対策を行政書士が解説します。
+- [鉄骨の工事は「とび・土工」か「鋼構造物」か｜業種の分かれ目](https://riekikoujyou.com/kensetsu/tekkotsu-kubun.html): 鉄骨工事の建設業許可は、とび・土工・コンクリート工事と鋼構造物工事のどちらが必要か。国の区分の考え方をもとに、判断の基準と屋外広告の扱いを解説します。
+- [電気工事の「建設業許可」と「電気工事業の登録」の違い｜両方必要なケース](https://riekikoujyou.com/kensetsu/denki-touroku.html): 電気工事業者に必要な建設業許可と電気工事業法の登録（みなし登録電気工事業者の届出）の違い、両方が必要になるケース、手続きの流れを解説します。
+- [建設業許可の解決事例（決算変更届未提出・実務経験10年・白色申告・自宅事務所）｜行政書士 山本利安事務所](https://riekikoujyou.com/kensetsu/jirei.html): 決算変更届を出していなかった会社の更新、請求書と銀行の入金記録による実務経験10年の証明、白色申告の個人事業主、自宅事務所での許可取得の事例です。
+- [実務経験証明書の書き方と記入例（兵庫県の建設業許可）｜行政書士 山本利安事務所](https://riekikoujyou.com/kensetsu/jitsumu-keiken.html): 建設業許可の実務経験証明書（様式第9号）の記入例と書き方のポイント。工事名の書き方、期間の積み上げ方、兵庫県で必要な確認資料、重複計算の禁止まで行政書士が解説します。
+
+## 事務所
+- [事務所と行政書士](https://riekikoujyou.com/kensetsu/about.html)
+- [料金・顧問契約](https://riekikoujyou.com/kensetsu/price.html): 新規60,000円〜、業種追加80,000円、更新50,000円〜、決算変更届40,000円（いずれも税別）、顧問契約中は半額
+- [相談の申し込み](https://riekikoujyou.com/kensetsu/contact.html)
