@@ -15,7 +15,7 @@
 - [障害福祉サービスの指定申請](https://riekikoujyou.com/gyomu/fukushi.html): 加古川市・兵庫県の要件・期限・窓口
 - [相続・遺言](https://riekikoujyou.com/gyomu/sozoku.html): 期限、遺産分割協議書、遺言書の種類と費用
 - [外国人雇用・在留資格](https://riekikoujyou.com/gyomu/gaikokujin.html): 2026年10月からの変更・更新の手数料
-- [AIの社内ルール作り・研修](https://riekikoujyou.com/#ai): AIの社内ルール作り、使い方の研修、書類作りの効率化。料金はお見積り
+- [AIの社内ルール作り・研修](https://riekikoujyou.com/ai/): AIの社内ルール作り、使い方の研修、書類作りの効率化。ルールの中身、お渡しする物、進め方、よくある質問。料金はお見積り
 
 ## 補助金・資金調達
 - [補助金・資金調達の支援](https://riekikoujyou.com/): 許可・お金・人・AIの相談の全体と、補助金を使える場面、相談の時期、実績
