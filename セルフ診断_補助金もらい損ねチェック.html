@@ -712,7 +712,7 @@ body {
           <p class="error-msg" id="emailError">有効なメールアドレスを入力してください。</p>
           <button type="submit" class="btn-cta" id="ctaBtn"><span id="ctaText"></span><span class="arrow">→</span></button>
         </form>
-        <p class="optin-privacy">ご入力いただいた情報は診断結果の送付のみに使用します。</p>
+        <p class="optin-privacy">ご入力いただいたメールアドレスは、補助金の情報と、当事務所のサービスのご案内を送るために使います。送信には、外部のフォームサービスを使います。くわしくは、<a href="jizokuka/privacy.html">プライバシーポリシー</a>をご覧ください。</p>
       </div>
     </div>
 
@@ -831,8 +831,8 @@ body {
     if (total >= 10) {
       zone.textContent = '「今すぐ動くべき」ゾーン';
       zone.className = 'result-zone zone-high';
-      title.textContent = 'あなたの会社は、いま補助金を「使える」タイミングにあります。';
-      body.textContent = '賃上げ・設備・採用のどれかが動こうとしている今こそ、相談すべき瞬間です。「決めてから」ではなく「決める前に」。この順番を守るだけで、同じ一手が、国の負担込みの一手に変わります。';
+      title.textContent = '補助金を検討する時期に来ています。';
+      body.textContent = '賃上げ・設備・採用のどれかが動こうとしている今が、検討を始める時期です。発注の前に、対象になるかを確かめてください。交付決定の前に発注すると、対象外になる制度が多くあります。補助金には審査があり、必ず受け取れるものではありません。';
       ctaText.textContent = '無料診断の詳細を受け取る';
     } else if (total >= 5) {
       zone.textContent = '「準備を始めるべき」ゾーン';

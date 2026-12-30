@@ -327,7 +327,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
           <p class="optin-note">※ 営業メールは送りません。いつでも解除できます。</p>
         </form>
       </div>
-      <div class="optin-success" id="ctaOptinSuccess">ありがとうございます。ガイドをメールでお送りしました。受信ボックスをご確認ください。</div>
+      <div class="optin-success" id="ctaOptinSuccess">お申し込みを受け付けました。資料は、事務所からメールでお送りします。</div>
     </div>
     <div class="pull-quote" style="color:#fff">資金調達、会社経営は自分次第。</div>
   </div>
@@ -388,9 +388,16 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
       emailInput.style.borderColor = '#c0392b';
       return false;
     }
-    fetch('https://formsubmit.co/ajax/sougyousoudan512@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,_subject:'【ファネルハブ】新規リード獲得',_template:'table',page:location.pathname})}).catch(function(){});
-    document.getElementById(prefix + 'OptinForm').classList.add('hidden');
-    document.getElementById(prefix + 'OptinSuccess').classList.add('show');
+    var okBox = document.getElementById(prefix + 'OptinSuccess');
+    fetch('https://formsubmit.co/ajax/sougyousoudan512@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,_subject:'【ファネルハブ】新規リード獲得',_template:'table',page:location.pathname})}).then(function(r){
+      if(!r.ok){ throw new Error('send'); }
+      okBox.textContent = 'お申し込みを受け付けました。資料は、事務所からメールでお送りします。';
+      document.getElementById(prefix + 'OptinForm').classList.add('hidden');
+      okBox.classList.add('show');
+    }).catch(function(){
+      okBox.textContent = '送信できませんでした。お電話かメールでご連絡ください。';
+      okBox.classList.add('show');
+    });
     return false;
   };
 

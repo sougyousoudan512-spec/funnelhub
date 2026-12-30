@@ -338,7 +338,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
           </li>
           <li>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            電子申請の最終入力まで代行
+            電子申請の画面操作をご案内（多くの制度で、入力と送信は申請者ご自身）
           </li>
           <li>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
@@ -351,7 +351,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
         </ul>
         <div class="ladder-for">
           <strong>こんな方に</strong>
-          本業に専念しながら、面倒をまるごと預けたい方
+          本業を続けながら、計画づくりの助言と書類の確認を受けたい方
         </div>
         <a href="mailto:sougyousoudan512@gmail.com" class="btn btn-primary" style="text-align:center;justify-content:center">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -369,7 +369,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 <section class="questions" id="questions">
   <div class="wrap">
     <p class="eyebrow">3つのチェックポイント</p>
-    <h2 class="section-title">この三つに一つでも「はい」なら、<br>あなたは補助金を「使える」会社です。</h2>
+    <h2 class="section-title">この三つに一つでも「はい」なら、<br>補助金を検討する時期です。</h2>
     <div class="q-cards">
       <div class="q-card" data-q="1" onclick="toggleQuestion(this)">
         <div class="q-icon">
@@ -494,7 +494,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
           <p class="optin-note">※ 営業メールは送りません。いつでも解除できます。</p>
         </form>
       </div>
-      <div class="optin-success" id="finalOptinSuccess">ありがとうございます。ガイドをメールでお送りしました。受信ボックスをご確認ください。</div>
+      <div class="optin-success" id="finalOptinSuccess">お申し込みを受け付けました。資料は、事務所からメールでお送りします。</div>
     </div>
     <div class="pull-quote">差をつけているのは、頭のよさでも会社の大きさでもありません。ただ、知っているか知らないか。</div>
   </div>
@@ -562,11 +562,19 @@ function handleOptin(e,prefix){
   if(!re.test(email)){ if(emailInput) emailInput.style.borderColor='#c0392b'; return false; }
   var form=document.getElementById(prefix+'OptinForm');
   var success=document.getElementById(prefix+'OptinSuccess');
-  fetch('https://formsubmit.co/ajax/sougyousoudan512@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,_subject:'【ファネルハブ】新規リード獲得',_template:'table',page:location.pathname})}).catch(function(){});
-  if(form&&success){
-    form.classList.add('hidden');
-    success.classList.add('show');
-  }
+  fetch('https://formsubmit.co/ajax/sougyousoudan512@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,_subject:'【ファネルハブ】新規リード獲得',_template:'table',page:location.pathname})}).then(function(r){
+    if(!r.ok){ throw new Error('send'); }
+    if(form&&success){
+      success.textContent='お申し込みを受け付けました。資料は、事務所からメールでお送りします。';
+      form.classList.add('hidden');
+      success.classList.add('show');
+    }
+  }).catch(function(){
+    if(success){
+      success.textContent='送信できませんでした。お電話かメールでご連絡ください。';
+      success.classList.add('show');
+    }
+  });
   return false;
 }
 </script>

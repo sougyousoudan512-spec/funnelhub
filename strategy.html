@@ -239,8 +239,8 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
           <p class="wall-belief-label">思い込み</p>
           <p>「専門知識がない、時間がないから自分には無理」</p>
         </div>
-        <p class="wall-body">伴走支援と仕組み化で、未経験でも採択した事例は多数。面倒な山場はまるごと任せる。あなたがやるべきは「これからの予定」を教えてくれること、それだけ。</p>
-        <div class="wall-quote">面倒な山場は、まるごと任せていい場所。</div>
+        <p class="wall-body">伴走支援と仕組み化で、未経験でも採択した事例は多数。計画の中身は、申請者ご自身に考えていただく。当事務所は、聞き取り、助言、文章の整理、書類の確認を担当する。</p>
+        <div class="wall-quote">分からない所を、そのまま聞ける場所。</div>
       </div>
 
       <!-- 壁3 -->
@@ -283,8 +283,8 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
       <div class="secret-item fade-in">
         <div class="secret-num">2</div>
         <div class="secret-content">
-          <h3>面倒な山場はまるごと任せる</h3>
-          <p>本業の手を止めずに、書類の山場だけ預ける。最終入力まで代行。</p>
+          <h3>書類の準備を支える</h3>
+          <p>本業の手を止めずに進められるよう、書類の準備を支える。電子申請は、多くの制度で申請者ご自身。画面操作はご案内する。</p>
         </div>
       </div>
       <div class="secret-item fade-in">
@@ -347,7 +347,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
           <p class="optin-note">※ 営業メールは送りません。いつでも解除できます。</p>
         </form>
       </div>
-      <div class="optin-success" id="ctaOptinSuccess">ありがとうございます。ガイドをメールでお送りしました。受信ボックスをご確認ください。</div>
+      <div class="optin-success" id="ctaOptinSuccess">お申し込みを受け付けました。資料は、事務所からメールでお送りします。</div>
     </div>
     <div class="pull-quote" style="color:#fff">差をつけているのは、知っているか知らないか。それだけです。</div>
   </div>
@@ -410,9 +410,16 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
       emailInput.style.borderColor = '#c0392b';
       return false;
     }
-    fetch('https://formsubmit.co/ajax/sougyousoudan512@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,_subject:'【ファネルハブ】新規リード獲得',_template:'table',page:location.pathname})}).catch(function(){});
-    document.getElementById(prefix + 'OptinForm').classList.add('hidden');
-    document.getElementById(prefix + 'OptinSuccess').classList.add('show');
+    var okBox = document.getElementById(prefix + 'OptinSuccess');
+    fetch('https://formsubmit.co/ajax/sougyousoudan512@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email:email,_subject:'【ファネルハブ】新規リード獲得',_template:'table',page:location.pathname})}).then(function(r){
+      if(!r.ok){ throw new Error('send'); }
+      okBox.textContent = 'お申し込みを受け付けました。資料は、事務所からメールでお送りします。';
+      document.getElementById(prefix + 'OptinForm').classList.add('hidden');
+      okBox.classList.add('show');
+    }).catch(function(){
+      okBox.textContent = '送信できませんでした。お電話かメールでご連絡ください。';
+      okBox.classList.add('show');
+    });
     return false;
   };
 
