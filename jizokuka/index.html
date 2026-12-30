@@ -19,18 +19,20 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
-      "@id": "https://riekikoujyou.com/#office",
-      "name": "行政書士山本利安事務所",
-      "url": "https://riekikoujyou.com/",
+      "@type": "LegalService",
+      "@id": "https://riekikoujyou.com/kensetsu/#org",
+      "name": "行政書士 山本利安事務所",
+      "url": "https://riekikoujyou.com/gyomu/",
       "telephone": "+81-79-451-7325",
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "JP",
+        "postalCode": "675-0017",
         "addressRegion": "兵庫県",
         "addressLocality": "加古川市",
-        "streetAddress": "野口町良野609-1"
+        "streetAddress": "野口町良野609-1 2F"
       },
+      "openingHours": ["Mo-Fr 09:00-18:00", "Su 13:00-17:00"],
       "areaServed": [
         {"@type": "AdministrativeArea", "name": "兵庫県"},
         {"@type": "AdministrativeArea", "name": "大阪府"},
@@ -68,7 +70,7 @@
       "name": "山本利安",
       "image": "https://riekikoujyou.com/jizokuka/yamamoto.jpg",
       "jobTitle": "行政書士",
-      "worksFor": {"@id": "https://riekikoujyou.com/#office"},
+      "worksFor": {"@id": "https://riekikoujyou.com/kensetsu/#org"},
       "hasCredential": [
         {"@type": "EducationalOccupationalCredential", "name": "行政書士（登録番号 第18302544号）"},
         {"@type": "EducationalOccupationalCredential", "name": "認定経営革新等支援機関"}
@@ -80,7 +82,7 @@
       "name": "小規模事業者持続化補助金の申請サポート",
       "dateModified": "2026-12-30",
       "about": {"@type": "Thing", "name": "小規模事業者持続化補助金"},
-      "publisher": {"@id": "https://riekikoujyou.com/#office"}
+      "publisher": {"@id": "https://riekikoujyou.com/kensetsu/#org"}
     },
     {
       "@type": "FAQPage",
@@ -278,12 +280,11 @@
   <div class="wrap">
     <h2 id="stats-h">支援実績</h2>
     <div class="stats">
-      <div><div class="num">19,485<small>万円</small></div><div class="label">累計採択額</div></div>
-      <div><div class="num">349<small>件</small></div><div class="label">採択件数</div></div>
+      <div><div class="num">20,255<small>万円</small></div><div class="label">掲載事例の採択額</div></div>
+      <div><div class="num">58<small>件</small></div><div class="label">採択件数</div></div>
       <div><div class="num">8<small>業種</small></div><div class="label">対応業種</div></div>
     </div>
-    <!-- 【要確認】集計対象・時点 -->
-    <p class="note">※持続化補助金を含む補助金と、厚生労働省所管以外の助成金の累計（2026年11月時点）</p>
+    <p class="note">※採択件数は、申請を最初から最後まで担当し、採択された件数です。掲載事例の採択額は、<a href="../reviews.html">採択実績のページ</a>に載せている14件の合計です。</p>
   </div>
 </section>
 
@@ -590,7 +591,7 @@
 
 <footer>
   <div class="wrap">
-    <p>行政書士山本利安事務所｜兵庫県加古川市野口町良野609-1｜TEL 079-451-7325｜行政書士登録番号 第18302544号｜認定経営革新等支援機関</p>
+    <p>行政書士山本利安事務所｜兵庫県加古川市野口町良野609-1 2F｜TEL 079-451-7325｜行政書士登録番号 第18302544号｜認定経営革新等支援機関</p>
     <p><a href="https://riekikoujyou.com/">トップページ</a>｜<a href="privacy.html">プライバシーポリシー</a></p>
   </div>
 </footer>

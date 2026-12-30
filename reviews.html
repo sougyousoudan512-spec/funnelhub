@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>採択実績 / ケーススタディ | 脱・情弱経営 — 行政書士 山本利安</title>
-<meta name="description" content="補助金・助成金の採択実績とケーススタディ。累計採択額19,485万円、14件の採択支援。行政書士 山本利安（兵庫県加古川市）。">
+<link rel="canonical" href="https://riekikoujyou.com/reviews.html">
+<meta name="description" content="補助金・助成金の採択実績とケーススタディ。掲載事例14件、採択額の合計20,255万円。行政書士 山本利安（兵庫県加古川市）。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
@@ -223,28 +224,28 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
         <div class="stat-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
         </div>
-        <div class="stat-number"><span class="count" data-target="19485">0</span><span class="stat-unit">万円</span></div>
-        <div class="stat-label">累計採択額</div>
+        <div class="stat-number"><span class="count" data-target="20255">20,255</span><span class="stat-unit">万円</span></div>
+        <div class="stat-label">掲載事例の採択額</div>
       </div>
       <div class="stat-item fade-in">
         <div class="stat-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
         </div>
-        <div class="stat-number"><span class="count" data-target="14">0</span><span class="stat-unit">件</span></div>
-        <div class="stat-label">採択件数</div>
+        <div class="stat-number"><span class="count" data-target="14">14</span><span class="stat-unit">件</span></div>
+        <div class="stat-label">掲載事例</div>
       </div>
       <div class="stat-item fade-in">
         <div class="stat-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
         </div>
-        <div class="stat-number"><span class="count" data-target="8">0</span><span class="stat-unit">業種</span></div>
+        <div class="stat-number"><span class="count" data-target="8">8</span><span class="stat-unit">業種</span></div>
         <div class="stat-label">対応業種</div>
       </div>
       <div class="stat-item fade-in">
         <div class="stat-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
         </div>
-        <div class="stat-number"><span class="count" data-target="300">0</span><span class="stat-unit">社以上</span></div>
+        <div class="stat-number"><span class="count" data-target="300">300</span><span class="stat-unit">社以上</span></div>
         <div class="stat-label">支援実績</div>
       </div>
     </div>
@@ -255,7 +256,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 <section class="cases" id="cases">
   <div class="wrap">
     <p class="eyebrow">ケーススタディ</p>
-    <h2 class="section-title">全14件の採択実績</h2>
+    <h2 class="section-title">掲載している14件の採択実績</h2>
     <p class="section-body">業種も規模もさまざま。しかし共通しているのは、設備投資を「感覚」ではなく「計画」に変えたこと。</p>
 
     <div class="cases-grid">
@@ -534,6 +535,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 /* ===== Count-up with IntersectionObserver ===== */
 (function(){
   var counters=document.querySelectorAll('.count');
+  counters.forEach(function(el){el.textContent='0';});
   var animated=new Set();
 
   function animateCount(el){
