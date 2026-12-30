@@ -19,6 +19,12 @@
 ## 補助金・資金調達
 - [補助金・資金調達の支援](https://riekikoujyou.com/): 中小企業・小規模事業者向けの支援
 - [小規模事業者持続化補助金](https://riekikoujyou.com/jizokuka/): 令和9年度の内容、対象者診断、申請サポートの料金と流れ
+- [省力化投資補助金](https://riekikoujyou.com/shoryokuka/): 人手不足に悩む中小企業の設備投資。一般型とカタログ注文型。令和9年度の内容、対象者診断、料金と流れ
+- [新事業進出・ものづくり補助金](https://riekikoujyou.com/shinmono/): 新製品の開発、新しい分野への進出。最大1億円の枠も。令和9年度の内容、対象者診断、料金と流れ
+- [AX実装・デジタル化投資補助金（旧デジタル化・AI導入補助金）](https://riekikoujyou.com/digital/): ソフトやAIの導入、レジの入れ替え。令和9年度の内容、対象者診断、料金と流れ
+- [M&A・事業承継補助金](https://riekikoujyou.com/ma/): 親族や従業員への承継、会社の売り買い。令和9年度の内容、対象者診断、料金と流れ
+- [成長加速化補助金](https://riekikoujyou.com/kasoku/): 売上高100億円を目指す会社の大型投資。令和9年度の内容、対象者診断、料金と流れ
+- [Go-Tech事業](https://riekikoujyou.com/gotech/): 大学や公設試験研究機関と組む研究開発。令和9年度の内容、対象者診断、料金と流れ
 - [建設業者が使える補助金一覧](https://riekikoujyou.com/kensetsu/hojokin.html): 国・兵庫県・播磨の市町の補助金
 
 ## 事務所
