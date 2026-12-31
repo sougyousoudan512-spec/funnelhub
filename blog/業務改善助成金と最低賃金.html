@@ -47,13 +47,40 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 .cta-btn:hover{background:#7d5816;transform:translateY(-1px)}
 .site-footer{border-top:1px solid var(--line);padding:1.75rem clamp(1rem,4vw,2rem);text-align:center;font-size:.75rem;color:#aaa}
 </style>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+.topbar{position:static!important}
+</style>
 </head>
 <body>
 
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="../index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="../index.html#kyoka">許可</a><a href="../index.html#okane">お金</a><a href="../index.html#hito">人</a><a href="../index.html#ai">AI</a><a href="../gyomu/">料金</a><a href="../index.html#proof">実績</a><a href="../index.html#about">事務所について</a><a class="gh-cta" href="../index.html#contact">相談する</a></nav></div></div>
 <div class="topbar">
   <div class="topbar-inner">
     <a href="../index.html" class="back-link">← トップページに戻る</a>
-    <span class="topbar-brand">脱・情弱経営</span>
+    <a class="topbar-brand" href="index.html">ブログの一覧</a>
   </div>
 </div>
 
@@ -83,7 +110,7 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
     <li>作業手順の見直しにかかる専門家によるコンサルティング</li>
     <li>業務効率化につながる車両や什器（対象になるかは要件次第です）</li>
   </ul>
-  <p>単なる old to new の入れ替えではなく、「この投資で作業時間がこれだけ減る」「一人あたりの生産性がこう上がる」という説明がつくことが大切です。パソコン等の汎用品は対象外とされる場合があるなど、細かい線引きがあるので、機器選定の前に要件を確認してください。判断に迷う場合は、労働局の窓口やコールセンターに事前に確認できます。確認した内容を記録に残しておくと、あとの手続きも落ち着いて進められます。</p>
+  <p>古い設備を新しい設備に替えるだけではなく、「この投資で作業時間がこれだけ減る」「一人あたりの生産性がこう上がる」という説明がつくことが大切です。パソコン等の汎用品は対象外とされる場合があるなど、細かい線引きがあるので、機器選定の前に要件を確認してください。判断に迷う場合は、労働局の窓口やコールセンターに事前に確認できます。確認した内容を記録に残しておくと、あとの手続きも落ち着いて進められます。</p>
 
   <h2>進め方と注意点</h2>
   <p>進め方の大枠は、次のとおりです。</p>
@@ -100,7 +127,7 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
   <h2>まとめ——賃上げを「守り」から「攻め」に変える</h2>
   <p>最低賃金の引き上げは、中小企業にとって重い話です。でも、どうせ避けられないなら、それを設備投資の好機に変えてしまう。業務改善助成金は、そのための道具です。賃上げと生産性向上を同時にやり切った会社は、採用でも価格交渉でも一段強くなります。令和8年度は、秋のニュースを見てからでは間に合いませんでした。最低賃金のニュースを待たずに、早めに投資計画を立てていただけたらと思います。</p>
 
-  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、個別の受給を保証するものではありません。助成額・助成率・要件・受付状況は年度により変わります。最新の内容は必ず厚生労働省の公式情報でご確認ください。厚生労働省の助成金について、当事務所が行うのは制度の説明だけです。申請手続きの代行は社会保険労務士の業務範囲のため、社会保険労務士にご相談ください。</div>
+  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、個別の受給を保証するものではありません。助成額・助成率・要件・受付状況は年度により変わります。最新の内容は必ず厚生労働省の公式情報でご確認ください。厚生労働省の助成金について、当事務所が行うのは制度の説明だけです。申請手続きの代行は社会保険労務士の業務範囲のため、社会保険労務士にご相談ください。<br>公式ページ（2026年12月31日にリンク先を確認）：<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「業務改善助成金」</a></div>
 
   <div class="cta-box">
     <span class="cta-label">無料プレゼント</span>

@@ -250,8 +250,8 @@
 
 <style>
   :root{
-    --navy:#1b2a4a; --navy-2:#2a3d66; --gold:#a8741a; --gold-l:#f3ece0;
-    --bg:#faf8f4; --card:#ffffff; --text:#2b2b2b; --muted:#666; --line:#e6e0d6;
+    --navy:#1A2A4F; --navy-2:#2B3F70; --gold:#9E6F1C; --gold-l:#f3ece0;
+    --bg:#FBFAF7; --card:#ffffff; --text:#23272F; --muted:#666; --line:#E4E0D6;
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;color:var(--text);background:var(--bg);line-height:1.85}
@@ -381,12 +381,39 @@
   gtag('js', new Date());
   gtag('config', 'AW-745599035', {'allow_enhanced_conversions': false});
 </script>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+header.site{position:static}
+</style>
 </head>
 <body>
 
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="../index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="../index.html#kyoka">許可</a><a href="../index.html#okane">お金</a><a href="../index.html#hito">人</a><a href="../index.html#ai">AI</a><a href="../gyomu/">料金</a><a href="../index.html#proof">実績</a><a href="../index.html#about">事務所について</a><a class="gh-cta" href="../index.html#contact">相談する</a></nav></div></div>
 <header class="site">
   <div class="wrap">
-    <a class="logo" href="https://riekikoujyou.com/">行政書士山本利安事務所</a>
+    <a class="logo" href="./">新事業進出・ものづくり補助金</a>
     <nav>
       <a href="#overview">制度の要点</a>
       <a href="#shindan">対象者診断</a>
@@ -424,7 +451,7 @@
     <div class="stats">
       <div><div class="num">20,255<small>万円</small></div><div class="label">掲載事例の採択額</div></div>
       <div><div class="num">58<small>件</small></div><div class="label">採択件数</div></div>
-      <div><div class="num">8<small>業種</small></div><div class="label">対応業種</div></div>
+      <div><div class="num">7<small>業種</small></div><div class="label">掲載事例の業種</div></div>
     </div>
     <p class="note">※この補助金だけの実績ではなく、扱った補助金の全体の数字です。採択件数は、申請を最初から最後まで担当し、採択された件数です（2019年5月の開業から2026年11月まで）。掲載事例の採択額は、<a href="../reviews.html">採択実績のページ</a>に載せている14件の合計です。</p>
   </div>
@@ -470,6 +497,7 @@
       <tr><th scope="row">グローバル枠</th><td>新事業進出枠と同じ</td><td>3分の2</td></tr>
       </tbody>
     </table></div>
+    <p class="src">※補助下限額は、革新的新製品・サービス枠が100万円、新事業進出枠とグローバル枠が750万円です（第2回公募要領）。</p>
     <h3 class="sub">次回の公募日程</h3>
     <p>第2回の受付は、2026年12月25日に終了しました。令和9年度の予算が成立した場合、第3回は2027年4月〜5月ごろ、第4回は8月〜9月ごろの予定です。</p>
     <p class="src">出典：中小企業庁「ミラサポplus」の<a href="https://mirasapo-plus.go.jp/wordpress/wp-content/uploads/2026/08/25184332/R9%E3%83%81%E3%83%A9%E3%82%B7_%E6%96%B0%E4%BA%8B%E6%A5%AD%E9%80%B2%E5%87%BA%E3%83%BB%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E8%A3%9C%E5%8A%A9%E9%87%91.pdf" rel="noopener">令和9年度チラシ</a>、中小機構の<a href="https://shinjigyou-monodukuri.smrj.go.jp/assets/documents/shinmono_application_guidelines_02.pdf" rel="noopener">第2回公募要領（1.0版）</a>、<a href="https://shinjigyou-monodukuri.smrj.go.jp/" rel="noopener">補助金の公式サイト</a>をもとに、当事務所が作成。申請の前に、最新の公募要領をご確認ください。</p>

@@ -47,13 +47,40 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 .cta-btn:hover{background:#7d5816;transform:translateY(-1px)}
 .site-footer{border-top:1px solid var(--line);padding:1.75rem clamp(1rem,4vw,2rem);text-align:center;font-size:.75rem;color:#aaa}
 </style>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+.topbar{position:static!important}
+</style>
 </head>
 <body>
 
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="../index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="../index.html#kyoka">許可</a><a href="../index.html#okane">お金</a><a href="../index.html#hito">人</a><a href="../index.html#ai">AI</a><a href="../gyomu/">料金</a><a href="../index.html#proof">実績</a><a href="../index.html#about">事務所について</a><a class="gh-cta" href="../index.html#contact">相談する</a></nav></div></div>
 <div class="topbar">
   <div class="topbar-inner">
     <a href="../index.html" class="back-link">← トップページに戻る</a>
-    <span class="topbar-brand">脱・情弱経営</span>
+    <a class="topbar-brand" href="index.html">ブログの一覧</a>
   </div>
 </div>
 
@@ -68,8 +95,8 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 
   <h2>どんな補助金か</h2>
   <p>省力化投資補助金（中小企業省力化投資補助金）は、人手不足に悩む中小企業が、省力化につながる設備やシステムを導入する費用の一部を補助する制度です。IoTやロボットをはじめ、人の作業を機械に置き換える投資が対象の中心になります。</p>
-  <p>この補助金の特徴として、あらかじめ登録された製品の中から選ぶ「カタログ注文型」の枠が用意されている場合があります。カタログに載っている汎用製品——たとえば清掃ロボット、配膳ロボット、自動倉庫、検品仕分け装置、無人搬送車といった類のもの——を、登録販売事業者と組んで導入する形です。事業計画書を一から書き上げる補助金に比べると、申請の負担が軽めに設計されているのが持ち味です。</p>
-  <p>一方で、カタログにない設備やオーダーメイドの仕組みを対象にできる「一般型」に相当する枠が設けられている場合もあります。補助率は費用の2分の1程度が目安とされることが多く、上限額は従業員数などによって変わる場合があります。賃上げに取り組むと上限が引き上がる仕組みが置かれることもあります。枠の構成・金額・要件は年度により変わります。最新は公式の公募要領でご確認ください。</p>
+  <p>この補助金には、「カタログ注文型」と「一般型」の2つの類型があります。「カタログ注文型」は、あらかじめ登録された製品の中から選ぶ類型です。カタログに載っている汎用製品——たとえば清掃ロボット、配膳ロボット、自動倉庫、検品仕分け装置、無人搬送車といった類のもの——を、登録販売事業者と組んで導入する形です。事業計画書を一から書き上げる補助金に比べると、申請の負担が軽めに設計されているのが持ち味です。</p>
+  <p>一方の「一般型」は、カタログにない設備やオーダーメイドの仕組みを対象にできる類型です。補助の上限は、カタログ注文型が最大1,500万円、一般型が最大1億円です。一般型の補助率は、中小企業が2分の1、小規模事業者が3分の2です（第9回の公募要領）。上限額は、従業員数によって変わります。大幅な賃上げに取り組むと、上限が引き上がる特例もあります。枠の構成・金額・要件は年度により変わります。最新は公式の公募要領でご確認ください。</p>
 
   <h2>向いているのは、こんな会社</h2>
   <p>わたしの見立てでは、次のような状況の会社は検討の価値があります。</p>
@@ -98,7 +125,7 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
   <h2>まとめ——「人が採れない」を投資で乗り越える</h2>
   <p>人手不足は、待っていても解消しません。だからこそ国も、省力化への投資に予算をつけています。「人がいない」と嘆く時間を、「人がいなくても回る工程づくり」に振り向ける。その費用の一部を補助金でまかなう。この順番で考えられる会社が、これからの10年を生き残るのだと思います。人が足りないのは、あなたの会社だけではありません。だからこそ、先に動いた会社から楽になっていきます。検討はぜひ、投資を決める前に。</p>
 
-  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、個別の採択や補助金の交付を保証するものではありません。枠の構成・補助率・上限額・対象製品などの制度内容は年度により変わります。最新の内容は必ず公式の公募要領でご確認ください。</div>
+  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、個別の採択や補助金の交付を保証するものではありません。枠の構成・補助率・上限額・対象製品などの制度内容は年度により変わります。最新の内容は必ず公式の公募要領でご確認ください。<br>公式ページ（2026年12月31日にリンク先を確認）：<a href="https://shoryokuka.smrj.go.jp/" rel="noopener" style="color:inherit;text-decoration:underline">中小企業省力化投資補助金の公式サイト</a></div>
 
   <div class="cta-box">
     <span class="cta-label">無料プレゼント</span>

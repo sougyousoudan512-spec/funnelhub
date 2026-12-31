@@ -47,13 +47,40 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 .cta-btn:hover{background:#7d5816;transform:translateY(-1px)}
 .site-footer{border-top:1px solid var(--line);padding:1.75rem clamp(1rem,4vw,2rem);text-align:center;font-size:.75rem;color:#aaa}
 </style>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+.topbar{position:static!important}
+</style>
 </head>
 <body>
 
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="../index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="../index.html#kyoka">許可</a><a href="../index.html#okane">お金</a><a href="../index.html#hito">人</a><a href="../index.html#ai">AI</a><a href="../gyomu/">料金</a><a href="../index.html#proof">実績</a><a href="../index.html#about">事務所について</a><a class="gh-cta" href="../index.html#contact">相談する</a></nav></div></div>
 <div class="topbar">
   <div class="topbar-inner">
     <a href="../index.html" class="back-link">← トップページに戻る</a>
-    <span class="topbar-brand">脱・情弱経営</span>
+    <a class="topbar-brand" href="index.html">ブログの一覧</a>
   </div>
 </div>
 
@@ -68,11 +95,11 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 
   <h2>先端設備等導入計画とは</h2>
   <p>先端設備等導入計画は、中小企業等経営強化法にもとづく制度で、中小企業が生産性を高めるための設備投資の計画を作り、設備を置く市町村の認定を受けるものです。加古川市の工場に機械を入れるなら加古川市、姫路市なら姫路市、というように、申請先は「設備の所在地の市町村」です。</p>
-  <p>計画に書くのは、大まかに言えば「どんな設備を入れて、労働生産性をどれだけ伸ばすか」です。生産性の目標水準や対象設備の範囲は制度で定められており、年度により変わります。最新は公式の案内・公募要領でご確認ください。</p>
+  <p>計画に書くのは、大まかに言えば「どんな設備を入れて、労働生産性をどれだけ伸ばすか」です。生産性の目標水準や対象設備の範囲は制度で定められており、年度により変わります。最新は中小企業庁・市町村の案内でご確認ください。</p>
 
   <h2>いちばんのメリット——固定資産税の特例</h2>
-  <p>認定を受けた計画にもとづいて一定の設備を取得すると、その設備にかかる固定資産税の課税標準が、一定期間軽減される場合があります。固定資産税の特例を受けるには、従業員への賃上げ方針の表明が必要です。給与の総額を1.5％以上増やすと表明した場合は、3年間、課税標準が2分の1になります。3％以上と表明した場合は、5年間、4分の1になります。今の特例の適用期間は、令和8年度末（2027年3月31日）までです。具体的な率・期間は年度により変わりますので、目安として捉え、最新は公式の公募要領・市町村の案内でご確認ください。</p>
-  <p>固定資産税は、利益が出ていてもいなくても毎年かかる税金です。だからこそ、軽減の効果は業績に関係なく確実に効いてくる。数百万円、数千万円の設備なら、数年分の軽減額は決して小さくありません。</p>
+  <p>認定を受けた計画にもとづいて一定の設備を取得すると、その設備にかかる固定資産税の課税標準が、一定期間軽減される場合があります。固定資産税の特例を受けるには、従業員への賃上げ方針の表明が必要です。給与の総額を1.5％以上増やすと表明した場合は、3年間、課税標準が2分の1になります。3％以上と表明した場合は、5年間、4分の1になります。今の特例の適用期間は、令和8年度末（2027年3月31日）までです。具体的な率・期間は年度により変わりますので、目安として捉え、最新は中小企業庁・市町村の案内でご確認ください。</p>
+  <p>固定資産税は、利益が出ていてもいなくても毎年かかる税金です。だからこそ、要件を満たして特例を受けると、3年間または5年間、毎年の固定資産税が軽くなります。数百万円、数千万円の設備なら、数年分の軽減額は決して小さくありません。</p>
 
   <h2>ここでも「順番」が命——取得前の認定が原則</h2>
   <p>このブログで繰り返しお伝えしている「順番」の話が、ここでも出てきます。先端設備等導入計画は、原則として設備を取得する前に認定を受けておく必要があります。買ってしまったあとに「そういえば」と申請しても、原則として間に合いません。</p>
@@ -102,9 +129,9 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 
   <h2>まとめ</h2>
   <p>先端設備等導入計画は、設備投資の「買う前のひと手間」で、毎年の固定資産税が軽くなる場合があるお得な制度です。原則は取得前の認定。ここを外すと使えません。</p>
-  <p>設備の入れ替えを考え始めたら、見積もりと並行して、この制度が使えるかを確認する。その習慣だけで、投資の手取り負担が変わってきます。要件・特例の内容は年度により変わりますので、最新は公式の公募要領でご確認のうえ、迷ったら早めにご相談ください。</p>
+  <p>設備の入れ替えを考え始めたら、見積もりと並行して、この制度が使えるかを確認する。その習慣だけで、投資の手取り負担が変わってきます。要件・特例の内容は年度により変わりますので、最新は中小企業庁・市町村の案内でご確認のうえ、迷ったら早めにご相談ください。</p>
 
-  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、認定や税の特例の適用を保証するものではありません。対象設備・軽減の割合や期間・手続きは制度や年度により変わります。最新の内容は必ず公式の公募要領・市町村の案内でご確認ください。個別の税務は税理士にご相談ください。</div>
+  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、認定や税の特例の適用を保証するものではありません。対象設備・軽減の割合や期間・手続きは制度や年度により変わります。最新の内容は必ず中小企業庁・市町村の案内でご確認ください。個別の税務は税理士にご相談ください。<br>公式ページ（2026年12月31日にリンク先を確認）：<a href="https://www.chusho.meti.go.jp/keiei/seisansei/index.html" rel="noopener" style="color:inherit;text-decoration:underline">中小企業庁「先端設備等導入制度による支援」</a></div>
 
   <div class="cta-box">
     <span class="cta-label">無料プレゼント</span>

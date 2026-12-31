@@ -208,8 +208,37 @@
     .row .k{min-width:0}
   }
 </style>
+<style id="gh-css">
+/* 目次のボタンを、共通の上部の下へ下げる */
+.hb{top:78px!important}
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+</style>
 </head>
-<body><div style="max-width:820px;margin:0 auto;padding:12px 22px"><a href="index.html" style="font-size:14px;color:#9E6F1C;text-decoration:none;font-weight:600">← トップページへ戻る</a> ｜ <a href="index.html" style="font-size:14px;color:#1A2A4F;text-decoration:none">脱・情弱経営を読む</a> ｜ <a href="セルフ診断_補助金もらい損ねチェック.html" style="font-size:14px;color:#1A2A4F;text-decoration:none">セルフ診断を受ける</a></div>
+<body>
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="index.html#kyoka">許可</a><a href="index.html#okane">お金</a><a href="index.html#hito">人</a><a href="index.html#ai">AI</a><a href="gyomu/">料金</a><a href="index.html#proof">実績</a><a href="index.html#about">事務所について</a><a class="gh-cta" href="index.html#contact">相談する</a></nav></div></div>
+<div style="max-width:820px;margin:0 auto;padding:12px 22px"><a href="index.html" style="font-size:14px;color:#9E6F1C;text-decoration:none;font-weight:600">← トップページへ戻る</a> ｜ <a href="index.html" style="font-size:14px;color:#1A2A4F;text-decoration:none">脱・情弱経営を読む</a> ｜ <a href="セルフ診断_補助金もらい損ねチェック.html" style="font-size:14px;color:#1A2A4F;text-decoration:none">セルフ診断を受ける</a></div>
 <div id="progress"></div>
 
 <button class="hb" id="hb" aria-label="目次"><span></span><span></span><span></span></button>
@@ -267,9 +296,9 @@
       <div class="howto">
         <h4>金額は「2つの数字」で、ごまかさずに示します</h4>
         <p><b style="color:var(--ink)">① 公式の上限・補助率</b>：公募要領・省庁/自治体ページに明記された数字。</p>
-        <p><b style="color:var(--ink)">② 獲得イメージ</b>：実際にだいたいいくら手元に入るかの目安。採択結果概要の申請額分布があるものはその公式データから算出、なければ補助率と一般的な投資額からの試算（その旨を明記）。</p>
+        <p><b style="color:var(--ink)">② 金額の目安</b>：申請額や補助率からの目安です。採択や入金を約束する金額ではありません。採択結果概要の申請額分布があるものはその公式データから算出、なければ補助率と一般的な投資額からの試算（その旨を明記）。</p>
         <div class="pull" style="font-family:var(--sans);font-size:.95rem;font-weight:500;margin:14px 0 0">
-          <b>公式データの一例：</b>新事業進出補助金 第2回公募の採択結果概要（中小機構）では、応募2,350件のうち、補助金の申請額が最も多い価格帯は2,500万〜3,000万円未満（480件）でした。この金額は補助金の申請額で、投資額ではありません。
+          <b>公式データの一例：</b>新事業進出補助金 第2回公募の採択結果概要（中小機構）では、応募2,350件のうち、補助金の申請額が最も多い価格帯は2,500万〜3,000万円未満（480件）でした。採択は832者です。この金額は補助金の申請額です。投資額でも、採択された額でもありません。統合の前の制度の数字です。
         </div>
         <div class="rules3">
           <div class="r"><b>① 多くは後払い</b><br><span>先に自社で支払い、完了後の申請で数か月後に入金。</span></div>
@@ -331,42 +360,48 @@
       <div class="card money"><div class="topline"><div class="no">1</div><div class="ttl">新事業進出・ものづくり補助金<br><span style="font-size:.8rem;font-weight:500;color:var(--ink-soft)">（旧ものづくり補助金＋旧新事業進出補助金が統合）</span></div></div>
         <div class="row"><div class="k">対象</div><div class="v">新しい製品・サービスの開発や、新しい市場・分野への進出を行う中小企業（新しい製品を作るための工作機械・塗装設備など）</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">令和8年度より両制度を統合。正式名は「新事業進出・ものづくり商業サービス補助金」。枠は、革新的新製品・サービス枠、新事業進出枠、グローバル枠の3つ。補助上限は750万〜7,000万円（枠と従業員数で変わる。大幅な賃上げで最大9,000万円）。補助率は1/2または2/3。第2回の公募は2026年12月25日に締切済み。第3回は、2027年4月〜5月ごろの予定。令和9年度は、上限1億円の成長投資枠が加わる予定。新事業進出枠と革新的新製品・サービス枠の対象は、小規模事業者と100億宣言企業になる予定（令和9年度の予算の成立が前提）。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>2,500万〜3,000万円未満の申請が最多<span class="note">（公式：旧新事業進出補助金 第2回の補助金申請額の分布）。上限は枠と従業員数で変わる</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://shinjigyou-monodukuri.smrj.go.jp/" rel="noopener" style="color:inherit;text-decoration:underline">新事業進出・ものづくり商業サービス補助金の公式サイト（中小機構）</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>従業員20人以下は最大1,000万円または2,500万円<span class="note">（公式：第2回公募要領。革新的新製品・サービス枠は5人以下750万円、6〜20人1,000万円。新事業進出枠は2,500万円。賃上げの特例を除く）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>新しい製品を作るための設備なら、対象になり得る。今の製品の作り方を良くするだけの設備は対象外。その場合は、2番の省力化投資補助金を検討する。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">2</div><div class="ttl">中小企業省力化投資補助金（一般型）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">人手不足の解消・省力化に取り組む中小企業（製造業の自動化設備・搬送ロボット等）</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">省力化・生産性向上のための設備投資を支援。一般型の第9回は、2026年12月24日に締切済み。第10回の日程は未公表（2026年12月31日時点）。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数百万〜1,000万円超<span class="note">（補助率からの試算）。人手不足対策の自動化と相性がよい</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://shoryokuka.smrj.go.jp/" rel="noopener" style="color:inherit;text-decoration:underline">中小企業省力化投資補助金の公式サイト</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数百万〜1,000万円超<span class="note">（補助率からの試算）。人手不足対策の自動化と相性がよい</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「カタログ型」しか知らず、オーダーメイド設備が使える一般型を見落とすケースが多い。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">3</div><div class="ttl">大規模成長投資補助金</div></div>
         <div class="row"><div class="k">対象</div><div class="v">大型の工場建設・物流センター整備など、投資額20億円以上（100億宣言企業は15億円以上）の投資を行う中堅・中小・スタートアップ企業</div></div>
-        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">地域経済への波及効果が大きい大規模投資を支援。建物費が使える数少ない制度で、補助上限額は50億円（補助率1/3以下）。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数億円規模も<span class="note">（補助率からの試算）。工場新設で建物費を計上できるのが強み</span></div>
+        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">地域経済への波及効果が大きい大規模投資を支援。建物費も対象になる制度の1つで、補助上限額は50億円（補助率1/3以下）。6次公募は、2026年11月10日に採択結果が公表済み（申請163件、採択53件）。次回の公募の日程は未公表（2026年12月31日時点）。令和9年度の当初予算案には、この補助金が1,376億円で載っています（予算の成立前）。</div></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://chukentou-seichotoushi-hojo.jp/" rel="noopener" style="color:inherit;text-decoration:underline">大規模成長投資補助金の公式サイト</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数億円規模も<span class="note">（補助率からの試算）。工場新設で建物費を計上できるのが強み</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「補助金で建物は無理」と諦めがちだが、本制度は建物費が対象になる。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">4</div><div class="ttl">中小企業成長加速化補助金</div></div>
-        <div class="row"><div class="k">対象</div><div class="v">売上高100億円を目指す成長志向型の中小企業（工場新設・業務自動化）</div></div>
-        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">大胆な設備投資を支援。「売上高100億円を目指す宣言」をポータルに公表することが要件。3次は2026年11月12日に締切済み。4次は2027年4月〜5月ごろの予定（令和9年度の予算の成立が前提）。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数千万〜数億円規模<span class="note">（補助率からの試算）。成長宣言企業向けの大型枠</span></div>
+        <div class="row"><div class="k">対象</div><div class="v">売上高10億円以上100億円未満で、100億円を目指す中小企業（工場新設・業務自動化）</div></div>
+        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">大胆な設備投資を支援。上限5億円、補助率1/2。投資額1億円以上（税抜き）、賃上げ、「売上高100億円を目指す宣言」のポータルへの公表などが要件。3次は2026年11月12日に締切済み。4次は2027年4月〜5月ごろの予定（令和9年度の予算の成立が前提）。</div></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://growth-100-oku.smrj.go.jp/" rel="noopener" style="color:inherit;text-decoration:underline">100億企業成長ポータル（中小機構）</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数千万〜数億円規模<span class="note">（補助率からの試算）。成長宣言企業向けの大型枠</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「宣言」のハードルで敬遠されがちだが、成長意欲のある会社には有力。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">5</div><div class="ttl">デジタル化・AI導入補助金（旧IT導入補助金）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">業務効率化・DXのためのソフトウェア／AIツールを導入する中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">通常枠・インボイス枠・セキュリティ対策推進枠等。2026年の通常枠とインボイス枠の締切は、2027年1月7日17時（8次。その後の回は、日程表に記載なし）。通常枠は、補助額5万〜450万円、補助率1/2以内（条件により2/3以内）。令和9年度から「AX実装・デジタル化投資補助金」に変わる予定。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数十万〜数百万円<span class="note">（補助率からの試算）。生産管理・図面管理・勤怠など現場DXに</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://it-shien.smrj.go.jp/" rel="noopener" style="color:inherit;text-decoration:underline">デジタル化・AI導入補助金2026の公式サイト</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数十万〜数百万円<span class="note">（補助率からの試算）。生産管理・図面管理・勤怠など現場DXに</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「ITは専門外」で放置されがち。実は見積・工程・在庫管理ソフトが対象。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">6</div><div class="ttl">小規模事業者持続化補助金</div></div>
         <div class="row"><div class="k">対象</div><div class="v">従業員数の少ない小規模な町工場・工務店等の販路開拓・生産性向上</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">販路開拓等の取り組みを支援。商工会・商工会議所の支援を受けて申請。補助上限は通常枠で50万円（特例の上乗せあり）。パソコン・タブレットなど汎用性が高いものは対象外。第20回は2026年12月15日に締切済み。次回の日程は未公表。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数十万〜200万円規模<span class="note">（補助率からの試算）。小規模事業者の入口に最適</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://r6.jizokukahojokin.info/" rel="noopener" style="color:inherit;text-decoration:underline">小規模事業者持続化補助金の公式サイト（商工会議所地区）</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数十万〜200万円規模<span class="note">（補助率からの試算）。小規模事業者の入口に最適</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「金額が小さいから」と申請しない小規模事業者が多い。小規模事業者がよく使う制度だが、審査がある。第19回は、申請16,576件のうち、採択は7,819件（約47％）。</div></div>
       </div>
 
@@ -376,71 +411,81 @@
     <!-- ===== B ===== -->
     <section id="catB" class="chapter reveal">
       <div class="grp-head b"><div class="letter">B</div><div><h3>建設業に特化した「見落とし枠」</h3><p>採用・育成・安全――現場の"自腹"が、実は補助対象</p></div></div>
+      <div class="interlude"><p>この章には、厚生労働省の助成金が入っています。厚生労働省の助成金について、当事務所が行うのは制度の説明だけです。申請手続きの代行は社会保険労務士の業務範囲のため、社会保険労務士にご相談ください。</p></div>
 
       <div class="card"><div class="topline"><div class="no">7</div><div class="ttl">人材確保等支援助成金（建設キャリアアップシステム等活用促進コース）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">CCUSを活用し雇用管理改善に取り組む中小建設事業主</div></div>
-        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">昇格評定を受けた技能者の賃金を5%以上増加させた場合、建設技能者1人あたり16万円。上限は一事業年度あたり160万円。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>1人16万円〜年160万円<span class="note">（公式：助成額そのもの）</span></div>
+        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">雇っている建設技能者の全員をCCUSに登録し、レベル判定で上がった人の賃金を5％以上増やした場合、1人16万円。上限は一事業年度あたり160万円。賃金を上げる月の6か月前から2か月前までに、計画届が必要。</div></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kensetsu-kouwan/kensetsu-kaizen.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「建設事業主等に対する助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>1人16万円〜年160万円<span class="note">（公式：助成額そのもの）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>CCUS登録だけして助成金の存在を知らない会社が非常に多い。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">8</div><div class="ttl">人材確保等支援助成金（若年者及び女性に魅力ある職場づくり事業コース・建設分野）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">若年者・女性の入職・定着に取り組む建設事業主／団体</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">令和8年4月改正で定着助成を新設。新規入職者が6か月定着した場合に1人あたり42万円を上乗せ、上限126万円（年度あたり3名まで）。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>1人42万円〜年126万円の上乗せ<span class="note">（公式：助成額そのもの）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kensetsu-kouwan/kensetsu-kaizen.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「建設事業主等に対する助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>1人42万円〜年126万円の上乗せ<span class="note">（公式：助成額そのもの）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「採用にお金が出る」と知らず、見学会や新人研修の費用を自腹で払い続けている。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">9</div><div class="ttl">人材開発支援助成金（建設労働者技能実習コース）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">技能講習・特別教育を受けさせる建設事業主</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">1技能実習につき1人あたり10万円が上限（経費助成）。年間で最大500万円まで活用可能。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>1人10万円〜年500万円<span class="note">（公式：助成額そのもの）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kensetsu-kouwan/kensetsu-kaizen.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「建設事業主等に対する助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>1人10万円〜年500万円<span class="note">（公式：助成額そのもの）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>資格取得を「会社の経費」で済ませ、助成金申請を忘れる現場が多い。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">10</div><div class="ttl">人材開発支援助成金（建設労働者認定訓練コース）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">認定職業訓練校に通わせ体系的な技術習得を行う中小建設事業主</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">認定職業訓練に係る賃金・経費を助成。中長期の多能工・現場責任者育成に。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>経費・賃金の一部<span class="note">（補助率からの試算）。育成と助成を同時に</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kensetsu-kouwan/kensetsu-kaizen.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「建設事業主等に対する助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>経費・賃金の一部<span class="note">（補助率からの試算）。育成と助成を同時に</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「外部に通わせるとお金がかかる」だけで判断し、助成の存在を知らない。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">11</div><div class="ttl">建設機械の安全装置・買い替え助成（建災防系）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">建設業許可を持つ中小企業の安全対策</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">建災防の「高度安全機械等導入支援補助金」。積載形トラッククレーンの過負荷防止装置や、油圧ショベル等の近接センサー・監視モニターなど、安全装置の費用の一部を補助。補助率は1/2。上限は1台あたり100万円（監視・警告型は50万円）、年度内500万円まで。購入済みの機械は対象外。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>1台あたり上限50万円または100万円<span class="note">（公式：補助率1/2、年度内500万円まで）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.kensaibou.or.jp/support/subsidy/index.html" rel="noopener" style="color:inherit;text-decoration:underline">建災防「高度安全機械等導入支援補助金事業のご案内」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>1台あたり上限50万円または100万円<span class="note">（公式：補助率1/2、年度内500万円まで）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>安全装置の追加に補助が出ること自体が知られていない。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">12</div><div class="ttl">建設ディレクター育成講座 受講補助（都道府県の制度／例：大分県・鹿児島県 ほか）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">女性活躍・人手不足解消に取り組む県内建設業者</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">建設ディレクター育成講座の受講に係る経費の一部を補助。大分県・鹿児島県などが県の建設産業担い手確保・女性活躍推進事業として実施（実施有無・内容・上限は自治体ごとに異なる）。お住まいの都道府県の建設業協会・県HPをご確認ください。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>受講料の一部<span class="note">（実施自治体ごとに設定）。事務・施工管理の効率化に</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.pref.oita.jp/site/n-kennsetsugyou/r7blockskensetsud.html" rel="noopener" style="color:inherit;text-decoration:underline">大分県「建設ディレクター育成講座受講に係る補助金」</a>、<a href="https://www.pref.kagoshima.jp/ah01/kanri/ninaitekakuho.html" rel="noopener" style="color:inherit;text-decoration:underline">鹿児島県「令和8年度建設産業担い手確保・育成・定着促進事業」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>受講料の一部<span class="note">（実施自治体ごとに設定）。事務・施工管理の効率化に</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>自治体独自のため存在に気づかれにくい。「県名＋建設ディレクター＋補助」で要検索。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">13</div><div class="ttl">建設業 若手人材確保・定着支援補助（市区町村の制度）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">市内建設業等の若手人材確保・定着</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">若手人材の確保・定着のための費用（合同企業説明会への出展、資格の受験費用など）を支援する市区町村独自の制度（例：横浜市の建設業活性化対策助成金は、年度内の合計で10万円まで）。実施有無・内容・上限は自治体ごとに異なるため、お住まいの市区町村の産業・建設担当課のHPをご確認ください。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数万〜10万円程度<span class="note">（実施自治体ごとに設定）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.city.yokohama.lg.jp/business/koyo-syugyo/koyosokushin/kasseika/kasseika_joseikin.html" rel="noopener" style="color:inherit;text-decoration:underline">横浜市「建設業活性化対策助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数万〜10万円程度<span class="note">（実施自治体ごとに設定）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>市区町村レベルの制度で、地元の会社ほど見落としやすい。「市区町村名＋建設業＋人材確保＋補助」で要検索。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">14</div><div class="ttl">建設業 熱中症対策器具導入補助（市区町村の制度／例：佐賀市・島田市・横須賀市 ほか）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">市内建設業等の労働環境整備（ファン付きウェア・スポットクーラー等）</div></div>
-        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">夏季の熱中症対策器具等の導入費用を一部補助。佐賀市（職場の熱中症対策支援補助金／経費の1/2以内、上限20万円。従業員がいない場合は10万円）、島田市（地域産業振興事業費補助金／経費の1/2以内、上限5万円。従業員1人につき1万円まで）、横須賀市（建設業熱中症対策補助金／経費の1/2、上限10万円）などが実施。島田市と横須賀市は、購入前の申請が必要。内容・上限・受付期間は自治体ごとに異なります。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>器具費の一部<span class="note">（例：経費の1/2、上限5万〜20万円・実施自治体ごとに設定）。空調服・送風機等に</span></div>
+        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">夏季の熱中症対策器具等の導入費用を一部補助。佐賀市（職場の熱中症対策支援補助金／経費の1/2以内、上限20万円。従業員がいない場合は10万円）、島田市（地域産業振興事業費補助金／経費の1/2以内、上限5万円。従業員1人につき1万円まで）、横須賀市（建設業熱中症対策補助金／経費の1/2、上限10万円）などが実施。島田市と横須賀市は、購入前の申請が必要。佐賀市の令和8年度の申請は、2026年6月30日で終了。島田市の令和8年度後期分の受付も終了。横須賀市の申請は、2027年1月31日まで。内容・上限・受付期間は自治体ごとに異なります。</div></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.city.saga.lg.jp/material/files/group/17/flyer_nettyuusyou.pdf" rel="noopener" style="color:inherit;text-decoration:underline">佐賀市「職場の熱中症対策支援補助金」のチラシ（PDF）</a>、<a href="https://www.city.shimada.shizuoka.jp/gyosei-docs/tiikisangyouhojo.html" rel="noopener" style="color:inherit;text-decoration:underline">島田市「地域産業振興事業費補助金」</a>、<a href="https://www.city.yokosuka.kanagawa.jp/4402/sangyoshinko/nettyuusyou.html" rel="noopener" style="color:inherit;text-decoration:underline">横須賀市「建設業熱中症対策補助金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>器具費の一部<span class="note">（例：経費の1/2、上限5万〜20万円・実施自治体ごとに設定）。空調服・送風機等に</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「自分で買うもの」と思い込み、購入前申請が必要な補助制度を確認していない。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">15</div><div class="ttl">新分野展開向けの補助（建設業の業態転換／新事業進出枠の活用）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">土木工事企業のリサイクル・再生エネルギー事業参入等</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">事業再構築補助金は公募を終了。今は、1番の補助金の新事業進出枠が、新分野展開に必要な機械装置や建物の投資を支援（賃上げ要件あり）。これは第2回の内容。令和9年度は、対象の会社が変わる予定。1番を参照。自動車などの車両（税法上の車両及び運搬具）は対象外。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数百万〜数千万円規模<span class="note">（補助率からの試算）。業態転換の設備投資に</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://shinjigyou-monodukuri.smrj.go.jp/" rel="noopener" style="color:inherit;text-decoration:underline">新事業進出・ものづくり商業サービス補助金の公式サイト（中小機構）</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数百万〜数千万円規模<span class="note">（補助率からの試算）。業態転換の設備投資に</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「補助金は設備更新だけ」と思い、新事業への活用を検討していない。</div></div>
       </div>
 
-      <div class="interlude"><p>建設業の社長へ。<span class="accent">採用・資格・安全・暑さ対策――今まで"自腹"だと思っていた費用</span>のほとんどに、お金が出る制度がありました。</p></div>
+      <div class="interlude"><p>建設業の社長へ。<span class="accent">採用・資格・安全・暑さ対策</span>には、費用の一部を補助する制度があります。条件と受付期間があります。</p></div>
     </section>
 
     <!-- ===== C ===== -->
@@ -450,35 +495,40 @@
       <div class="card money"><div class="topline"><div class="no">16</div><div class="ttl">市区町村の製造業設備投資補助（IoT・AI・ロボット／例：神戸市 ほか）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">市内の製造事業者の生産性向上・デジタル化</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">IoT・AI・ロボット等の先端技術活用のための機械設備・装置・システム費用を補助。神戸市（中小企業投資促進等助成制度）など、多くの市区町村が独自に実施（内容・上限は自治体ごとに異なる）。お住まいの市区町村の産業振興担当課のHPをご確認ください。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数十万〜数千万円規模<span class="note">（実施自治体ごとに設定）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.city.kobe.lg.jp/a93457/business/sangyoshinko/shokogyo/venture/monodukuri/toshisokushin/08tosisokushinjosei.html" rel="noopener" style="color:inherit;text-decoration:underline">神戸市「2026年度 神戸市中小企業投資促進等助成制度」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数十万〜数千万円規模<span class="note">（実施自治体ごとに設定）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>国の補助金ばかり見て、地元自治体の制度を確認していない。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">17</div><div class="ttl">神戸市 中小企業投資促進等助成制度</div></div>
         <div class="row"><div class="k">対象</div><div class="v">神戸市内で1年以上事業を営む中小企業者（新増設は中小製造業）</div></div>
-        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">設備投資・新増設、国際的品質規格(JISQ9100等)の認証取得、ロボット導入シミュレーション、ロボットSIer育成設備等が対象。設備投資・新増設の助成限度額は500万〜3,000万円。CO2を15%以上削減する設備は助成率を引き上げ。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>500万〜3,000万円<span class="note">（公式：神戸市の助成限度額）</span></div>
+        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">設備投資・新増設、国際的品質規格(JISQ9100等)の認証取得、ロボット導入シミュレーション、ロボットSIer育成設備等が対象。設備投資・新増設の限度額は、一般の区分で500万円。IoT・AI・ロボットの区分は1,000万円。海外生産拠点の市内移転と戦略産業分野は3,000万円。令和8年度の設備投資・新増設の申請は、2026年5月15日に終了。ロボット導入のシミュレーションなどの申請は、2027年2月26日まで（予算の範囲内で先着順）。CO2を15%以上削減する設備は助成率を引き上げ。</div></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.city.kobe.lg.jp/a93457/business/sangyoshinko/shokogyo/venture/monodukuri/toshisokushin/08tosisokushinjosei.html" rel="noopener" style="color:inherit;text-decoration:underline">神戸市「2026年度 神戸市中小企業投資促進等助成制度」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>一般の区分で最大500万円<span class="note">（公式：神戸市の助成限度額。区分により1,000万円・3,000万円）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>地元・神戸の手厚い制度を、国の補助金しか見ずに見逃している。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">18</div><div class="ttl">神戸市 国際的品質規格の認証取得補助（同制度内）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">専門分野の国際的な品質規格（JIS Q 9100、ISO 13485、IATF16949など）の認証を取得する神戸市内の中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">国際的品質マネジメントシステム規格の認証取得は助成率1/3以内・助成限度100万円。令和8年度の申請は2026年5月15日に終了。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>上限100万円<span class="note">（公式：神戸市の助成限度額）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.city.kobe.lg.jp/a93457/business/sangyoshinko/shokogyo/venture/monodukuri/toshisokushin/08tosisokushinjosei.html" rel="noopener" style="color:inherit;text-decoration:underline">神戸市「2026年度 神戸市中小企業投資促進等助成制度」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>上限100万円<span class="note">（公式：神戸市の助成限度額）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>品質規格の「認証取得費」に補助が出ることが知られていない。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">19</div><div class="ttl">省エネ設備更新・断熱補助（市区町村の制度／例：神戸市・燕市 ほか）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">エネルギー価格高騰の影響を受ける市内事業者</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">省エネ設備への更新や工場の遮熱・断熱工事の費用を補助。神戸市（省エネ設備更新補助金／経費の1/2、上限50万円）、燕市（工場等暑熱対策総合支援補助金／遮熱・断熱は経費の1/3）などが実施（内容・上限は自治体ごとに異なる）。令和8年度の受付は、どちらも終了。お住まいの市区町村のHPをご確認ください。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>設備費の一部<span class="note">（実施自治体ごとに設定）。電気代対策と一石二鳥</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.city.kobe.lg.jp/a31812/kobe-syoene2026.html" rel="noopener" style="color:inherit;text-decoration:underline">神戸市「神戸市省エネ設備更新補助金」</a>、<a href="https://www.city.tsubame.niigata.jp/soshiki/sangyo_shinko/2/shien/seido/shienseido/17566.html" rel="noopener" style="color:inherit;text-decoration:underline">燕市「燕市工場等暑熱対策総合支援補助金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>設備費の一部<span class="note">（実施自治体ごとに設定）。電気代対策と一石二鳥</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「電気代は固定費」と諦め、地元自治体の設備更新・断熱補助を検討していない。</div></div>
       </div>
 
       <div class="card money"><div class="topline"><div class="no">20</div><div class="ttl">工場・建物の新設向け補助（新事業進出枠の活用）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">新しい製品を新しい市場に出すために、工場などの建物を建設・改修する製造業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">1番の補助金の新事業進出枠とグローバル枠では、建物の建設・改修の費用（建物費）も対象。これは第2回の内容。令和9年度は、対象の会社が変わる予定。1番を参照。既存の製品を増産するための増設は対象外。建物の単なる購入や賃貸も対象外。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数百万〜数千万円規模<span class="note">（補助率からの試算）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://shinjigyou-monodukuri.smrj.go.jp/" rel="noopener" style="color:inherit;text-decoration:underline">新事業進出・ものづくり商業サービス補助金の公式サイト（中小機構）</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>数百万〜数千万円規模<span class="note">（補助率からの試算）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「建物は補助対象外」という思い込みで申請を諦めている。</div></div>
       </div>
 
@@ -488,74 +538,85 @@
     <!-- ===== D ===== -->
     <section id="catD" class="chapter reveal">
       <div class="grp-head d"><div class="letter">D</div><div><h3>賃上げ・働き方・人材系 ―「申請忘れ」が最も多いゾーン</h3><p>両業種共通 ｜ どうせやることに、お金が乗る</p></div></div>
+      <div class="interlude"><p>この章には、厚生労働省の助成金が入っています。厚生労働省の助成金について、当事務所が行うのは制度の説明だけです。申請手続きの代行は社会保険労務士の業務範囲のため、社会保険労務士にご相談ください。</p></div>
 
       <div class="card"><div class="topline"><div class="no">21</div><div class="ttl">業務改善助成金</div></div>
         <div class="row"><div class="k">対象</div><div class="v">事業場内最低賃金を一定額以上引き上げる中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">賃金引上げを条件に、生産性向上のための設備投資費用の一部を助成。特例事業者は最大600万円。特例事業者のうち物価高騰等要件に当たる場合は、通常は対象外のパソコン等も対象（新規導入に限る）。自動車（特殊用途自動車を除く）は対象外。令和8年度の受付は終了（2026年12月1日公表）。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>上限600万円まで<span class="note">（公式：助成上限／特例事業者）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「業務改善助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>上限600万円まで<span class="note">（公式：助成上限／特例事業者）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「賃上げはコスト」としか見ず、設備投資に補助が付くことを知らない。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">22</div><div class="ttl">キャリアアップ助成金（正社員化コース）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">非正規雇用労働者を正社員転換する中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">非正規の正社員転換を支援。有期雇用から正社員への転換は、中小企業で1人40万円（重点支援対象者は80万円）。令和8年4月新設の情報公表加算で1事業所あたり20万円を追加。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>1人あたり数十万円＋加算<span class="note">（公式：コース支給額）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/part_haken/jigyounushi/career.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「キャリアアップ助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>1人あたり数十万円＋加算<span class="note">（公式：コース支給額）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>現場に有期雇用が多い両業種で、転換しても申請していない会社が多い。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">23</div><div class="ttl">キャリアアップ助成金（賃金規定等改定・共通化コース）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">有期雇用労働者等の賃金規定を新設・改定する中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">賃金規定等改定コースは、有期雇用労働者等の基本給を3%以上増額した場合に、1人あたり4万〜7万円（中小企業）。賃金規定等共通化コースは、正社員と共通の賃金規定を新たに作り適用した場合に、1事業所あたり60万円（中小企業、1回のみ）。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>1人4万〜7万円／1事業所60万円<span class="note">（公式：コース支給額・中小企業）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/part_haken/jigyounushi/career.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「キャリアアップ助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>1人4万〜7万円／1事業所60万円<span class="note">（公式：コース支給額・中小企業）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>就業規則を整えるついでに取れる助成金を取りこぼしている。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">24</div><div class="ttl">キャリアアップ助成金（賞与・退職金制度導入コース）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">有期雇用労働者等に賞与・退職金制度を新設する中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">就業規則等に基づき新たに賞与・退職金制度を設け、実際に支給・積立てを行った事業主を支援。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>1事業所あたり数十万円規模<span class="note">（公式：コース支給額）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/part_haken/jigyounushi/career.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「キャリアアップ助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>1事業所あたり数十万円規模<span class="note">（公式：コース支給額）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>制度を作るなら助成対象に――の発想がなく、自腹で整備している。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">25</div><div class="ttl">働き方改革推進支援助成金（業種別課題対応コース）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">建設業など長時間労働が認められる業種の中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">時間外労働の削減や休日増加など、業種特有の課題に対応した取り組みを支援。建設業の上限は成果目標ごとに25万〜250万円、補助率は3/4。賃上げ加算あり。令和8年度の交付申請は2026年11月30日に締切済み。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>取組経費の一部＋賃上げ加算<span class="note">（公式：助成上限）。建設業の2024年問題対応に直結</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000120692_00001.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「働き方改革推進支援助成金（業種別課題対応コース）」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>取組経費の一部＋賃上げ加算<span class="note">（公式：助成上限）。建設業の2024年問題対応に直結</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「残業規制は守るしかない」と対策費を自腹で出している。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">26</div><div class="ttl">両立支援等助成金（育児休業・代替要員確保）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">育児休業の取得促進・代替要員確保に取り組む中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">令和8年度から、育児休業中の代替要員の新規雇用への助成に「1年以上」の区分を新設。支給額は業務を代替した期間で変わり、7日以上14日未満で9万円、1年以上で81万円。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>最大81万円<span class="note">（公式：代替期間1年以上の支給額）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kodomo/shokuba_kosodate/ryouritsu01/index.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「両立支援等助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>最大81万円<span class="note">（公式：代替期間1年以上の支給額）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「人が抜ける＝損」とだけ考え、代替要員確保の助成を使っていない。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">27</div><div class="ttl">65歳超雇用推進助成金</div></div>
         <div class="row"><div class="k">対象</div><div class="v">高年齢者の継続雇用・無期転換に取り組む事業主</div></div>
-        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">高年齢者評価制度等雇用管理改善コースは、能力評価と賃金・人事処遇制度の導入で60万円、短時間勤務制度などそのほかの措置で30万円（中小企業）。高年齢者無期雇用転換コースは1人40万円（中小企業）。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>1人40万円／制度整備で最大60万円<span class="note">（公式：中小企業の支給額）</span></div>
+        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">65歳超継続雇用促進コースは、65歳以上への定年引上げや定年の廃止などで15万〜240万円。高年齢者評価制度等雇用管理改善コースは、能力評価と賃金・人事処遇制度の導入で60万円、短時間勤務制度などそのほかの措置で30万円（中小企業）。高年齢者無期雇用転換コースは、50歳以上で定年前の有期契約の人を無期雇用に変えると1人40万円（中小企業）。</div></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139692.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「65歳超雇用推進助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>定年引上げなどで15万〜240万円／制度整備で最大60万円／無期転換は1人40万円<span class="note">（公式：令和8年度の案内。制度整備と無期転換は中小企業の額）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>熟練技能者の継続雇用が課題なのに、その制度整備に助成が出ると知らない。</div></div>
       </div>
 
-      <div class="card"><div class="topline"><div class="no">28</div><div class="ttl">人材開発支援助成金（設備投資助成の新設分）</div></div>
+      <div class="card"><div class="topline"><div class="no">28</div><div class="ttl">人材開発支援助成金（事業展開等リスキリング支援コースの設備投資加算）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">人材育成と設備投資を同時に行う中小企業</div></div>
-        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">令和8年度に人材開発支援助成金で設備投資助成が新設。教育＋設備を一体で支援。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>訓練経費・賃金＋設備の一部<span class="note">（公式：新設助成）</span></div>
-        <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>教育訓練の助成しか知らず、新設の設備投資助成を見落としている。</div></div>
+        <div class="row"><div class="k">公式の上限・補助率</div><div class="v">事業展開等リスキリング支援コースに「設備投資加算」が新設。訓練で使う機器と同じ種類の機器を入れると、費用の50％を助成。上限は1人15万円（10人以上で150万円）。訓練の後に、5％以上の賃上げか、資格手当による3％以上の賃金増が必要。対象は中小企業。</div></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/d01-1.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「人材開発支援助成金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>訓練経費・賃金＋機器の費用の50％<span class="note">（公式：設備投資加算。上限は1人15万円、10人以上で150万円）</span></div>
+        <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>教育訓練の助成しか知らず、新設の設備投資加算を見落としている。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">29</div><div class="ttl">エイジフレンドリー補助金（高年齢労働者の安全衛生確保対策補助金）</div></div>
         <div class="row"><div class="k">対象</div><div class="v">60歳以上の労働者が働く中小企業（製造業・建設業の現場に直結）</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">厚生労働省所管。専門家総合対策コース・熱中症対策コースは上限100万円、コラボヘルスコースは上限30万円。補助率はコースにより1/2・3/4・4/5。令和8年4月1日から、高年齢者の労災防止措置が努力義務に。関連予算は9.8億円（前年度7.6億円）。令和8年度の受付は2026年11月20日に終了。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>上限100万円<span class="note">（公式：コース上限／補助率最大4/5）</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://www.mhlw.go.jp/stf/newpage_09940.html" rel="noopener" style="color:inherit;text-decoration:underline">厚生労働省「エイジフレンドリー補助金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>上限100万円<span class="note">（公式：コース上限／補助率最大4/5）</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>段差解消・防滑床・アシストスーツ・空調服が補助対象と知られていない。</div></div>
       </div>
 
       <div class="card"><div class="topline"><div class="no">30</div><div class="ttl">事業承継・M&A補助金</div></div>
-        <div class="row"><div class="k">対象</div><div class="v">承継・M&A・統合フェーズにある中小企業（製造業・建設業で実績多数）</div></div>
+        <div class="row"><div class="k">対象</div><div class="v">承継・M&A・統合フェーズにある中小企業</div></div>
         <div class="row"><div class="k">公式の上限・補助率</div><div class="v">承継・M&Aのタイミングに合わせた設備投資や専門家活用費を幅広く支援。業種を問わず活用できる代表的制度。16次は2026年11月6日に締切済み。次回の日程は未公表。令和9年度から「M&amp;A・事業承継補助金」に名前が変わる予定。</div></div>
-        <div class="amount"><span class="lbl">獲得イメージ</span>数百万〜数千万円規模<span class="note">（補助率からの試算）。承継時の設備更新・専門家費に</span></div>
+        <div class="row"><div class="k">出典</div><div class="v"><a href="https://mirasapo-plus.go.jp/subsidy/syokei/" rel="noopener" style="color:inherit;text-decoration:underline">中小企業庁 ミラサポplus「事業承継・M&amp;A補助金」</a>（2026年12月31日にリンク先を確認）</div></div>
+        <div class="amount"><span class="lbl">金額の目安</span>上限は枠により150万〜1,000万円<span class="note">（公式：16次公募要領。100億企業の特例は2,000万円）。承継時の設備更新・専門家費に</span></div>
         <div class="blind"><svg class="ico" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="#a9741a" stroke-width="1.8"/><path d="M12 7v6M12 16.5h.01" stroke="#a9741a" stroke-width="2" stroke-linecap="round"/></svg><div><b>ここが盲点 → </b>「承継＝税金の話」と思い、承継時に使える設備・専門家補助を知らない。</div></div>
       </div>
     </section>
@@ -598,7 +659,7 @@
 
       <div class="proof-item biyo">
         <div class="pmid"><span class="pbadge">美容業</span><div class="pdev">新規カフェの立ち上げ</div><div class="ptheme">カフェ事業への新分野展開による売上回復・経営革新を通じた地域振興</div></div>
-        <div class="pamt"><div class="v">2,500<span class="man">万円</span></div><div class="c">獲得</div></div></div>
+        <div class="pamt"><div class="v">2,500<span class="man">万円</span></div><div class="c">採択</div></div></div>
 
       <div class="proof-item oroshi">
         <div class="pmid"><span class="pbadge">卸売業</span><div class="pdev">テント倉庫・ホイストクレーンの導入</div><div class="ptheme">循環型社会の確立と、前例のない農業ネットワークの設立</div></div>
@@ -610,11 +671,13 @@
 
       <div class="proof-item toso">
         <div class="pmid"><span class="pbadge">塗装業</span><div class="pdev">自動裁断機の導入</div><div class="ptheme">繰り返し使える養生製品による省力化・環境改善計画</div></div>
-        <div class="pamt"><div class="v">650<span class="man">万円</span></div><div class="c">取得</div></div></div>
+        <div class="pamt"><div class="v">650<span class="man">万円</span></div><div class="c">採択</div></div></div>
 
       <div class="proof-item">
         <div class="pmid"><span class="pbadge">製造業</span><div class="pdev">屋外野球練習場の新規設立</div><div class="ptheme">脱・一本足打法！ 屋外野球練習場の整備と収益の多角化</div></div>
-        <div class="pamt"><div class="v">200<span class="man">万円</span></div><div class="c">獲得</div></div></div>
+        <div class="pamt"><div class="v">200<span class="man">万円</span></div><div class="c">採択</div></div></div>
+
+      <p style="font-size:.86rem;color:#5b554a;line-height:1.7;margin:14px 0 0">※金額は採択時の補助金額です。入金額とは違う場合があります。</p>
 
       <div class="pull" style="margin-top:26px;font-size:1.12rem">200万円の小さな一歩から、4,000万円の大勝負まで。違いは「規模」ではなく、<b>「やるか、やらないか」</b>だけでした。<br>では――次は、あなたの番です。<b>あなたは、どうしますか？</b></div>
     </section>
@@ -633,7 +696,7 @@
 
       <div class="colophon">
         <h4>■ 出典・ご注意</h4>
-        本資料の金額・要件は、経済産業省・中小企業庁・中小企業基盤整備機構、厚生労働省、神戸市等の公式情報（公募要領・採択結果概要・各制度ページ）に基づきます。「獲得イメージ」は、公式の採択結果概要の申請額分布、または公式の補助率・上限額からの試算であり、交付を保証するものではありません。制度内容・公募時期・予算は変更され、予算枠に達し次第終了する場合があります。申請前には必ず各事務局の最新の公募要領をご確認ください。<br><br>
+        本資料の金額・要件は、経済産業省・中小企業庁・中小企業基盤整備機構、厚生労働省、神戸市等の公式情報（公募要領・採択結果概要・各制度ページ）に基づきます。「金額の目安」は、公式の採択結果概要の申請額分布、または公式の補助率・上限額からの試算であり、交付を保証するものではありません。制度内容・公募時期・予算は変更され、予算枠に達し次第終了する場合があります。申請前には必ず各事務局の最新の公募要領をご確認ください。<br><br>
         厚生労働省の助成金について、当事務所が行うのは制度の説明だけです。申請手続きの代行は社会保険労務士の業務範囲のため、社会保険労務士にご相談ください。<br><br>
         製造業・建設業の経営者へ ｜ 知らないと損している 補助金・助成金 30選 ｜ 2026年度（令和8年度）版
       </div>

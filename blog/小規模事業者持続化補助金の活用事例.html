@@ -51,13 +51,40 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 .cta-btn:hover{background:#7d5816;transform:translateY(-1px)}
 .site-footer{border-top:1px solid var(--line);padding:1.75rem clamp(1rem,4vw,2rem);text-align:center;font-size:.75rem;color:#aaa}
 </style>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+.topbar{position:static!important}
+</style>
 </head>
 <body>
 
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="../index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="../index.html#kyoka">許可</a><a href="../index.html#okane">お金</a><a href="../index.html#hito">人</a><a href="../index.html#ai">AI</a><a href="../gyomu/">料金</a><a href="../index.html#proof">実績</a><a href="../index.html#about">事務所について</a><a class="gh-cta" href="../index.html#contact">相談する</a></nav></div></div>
 <div class="topbar">
   <div class="topbar-inner">
     <a href="../index.html" class="back-link">← トップページに戻る</a>
-    <span class="topbar-brand">脱・情弱経営</span>
+    <a class="topbar-brand" href="index.html">ブログの一覧</a>
   </div>
 </div>
 
@@ -72,10 +99,11 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 
   <h2>どんな制度か</h2>
   <p>小規模事業者持続化補助金は、従業員数の少ない小規模事業者が、販路開拓や業務効率化に取り組む費用の一部を補助する制度です。ホームページの制作、チラシや看板、展示会への出展、店舗の改装といった費用が対象になる場合があります（対象経費・上限・補助率は年度や公募回により変わります。最新は公式の公募要領でご確認ください）。</p>
+  <p>第20回公募では、ホームページの費用とチラシ等の広報費に、それぞれ30万円の上限がありました。どちらも、その経費だけの申請はできませんでした。補助率は2/3、通常の上限は50万円です。第20回の受付は終わりました。次回の公募要領で確かめてください。</p>
   <p>特徴的なのは、商工会議所・商工会の支援を受けながら経営計画書を作って申請する、という建て付けです。金額の規模は設備投資系の補助金より小さめですが、そのぶん初めての方でも取り組みやすく、「補助金を使って会社を動かす」という経験の入口として、とてもよい制度だと感じています。</p>
 
   <h2>活用のパターン——こんな使われ方をしています</h2>
-  <p>守秘の関係で社名や詳細は伏せますが、わたしがこれまでの支援の中で見てきた取り組みを、業種と内容の粒度でいくつかご紹介します。</p>
+  <p>次の4つは、わたしが支援し、採択された申請をもとにした例です。守秘のため、社名は伏せ、業種と内容は大まかに書いています。</p>
   <div class="case-box">
     <span class="tag">金属加工業</span>
     <h3>下請け一本から、自社の技術を見せる窓口づくりへ</h3>
@@ -112,7 +140,7 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
   <p>小規模事業者持続化補助金は、金額だけを見れば派手な制度ではありません。でも、小さな会社にとって、販路開拓の費用の一部が補助されることの意味は決して小さくない。会社の規模が小さいほど、補助金一回の重みは大きいのです。</p>
   <p>「いつかやりたい」と思っている販路開拓があるなら、次の公募が、その前倒しのチャンスかもしれません。</p>
 
-  <div class="note">本記事で紹介した事例は、守秘のため業種・内容の粒度にとどめ、詳細を再構成しています。制度の対象経費・上限・補助率・スケジュールは年度や公募回により変わります。最新の内容は必ず公式の公募要領でご確認ください。</div>
+  <div class="note">本記事で紹介した4つの事例は、当事務所が支援し、採択された申請をもとにしています。守秘のため、業種と内容は大まかに書き、詳細は作り直しています。制度の対象経費・上限・補助率・スケジュールは年度や公募回により変わります。最新の内容は必ず公式の公募要領でご確認ください。<br>公式ページ（2026年12月31日にリンク先を確認）：<a href="https://r6.jizokukahojokin.info/" rel="noopener" style="color:inherit;text-decoration:underline">小規模事業者持続化補助金の公式サイト（商工会議所地区）</a></div>
 
   <div class="cta-box">
     <span class="cta-label">無料プレゼント</span>

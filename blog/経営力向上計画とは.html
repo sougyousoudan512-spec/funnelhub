@@ -47,13 +47,40 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 .cta-btn:hover{background:#7d5816;transform:translateY(-1px)}
 .site-footer{border-top:1px solid var(--line);padding:1.75rem clamp(1rem,4vw,2rem);text-align:center;font-size:.75rem;color:#aaa}
 </style>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+.topbar{position:static!important}
+</style>
 </head>
 <body>
 
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="../index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="../index.html#kyoka">許可</a><a href="../index.html#okane">お金</a><a href="../index.html#hito">人</a><a href="../index.html#ai">AI</a><a href="../gyomu/">料金</a><a href="../index.html#proof">実績</a><a href="../index.html#about">事務所について</a><a class="gh-cta" href="../index.html#contact">相談する</a></nav></div></div>
 <div class="topbar">
   <div class="topbar-inner">
     <a href="../index.html" class="back-link">← トップページに戻る</a>
-    <span class="topbar-brand">脱・情弱経営</span>
+    <a class="topbar-brand" href="index.html">ブログの一覧</a>
   </div>
 </div>
 
@@ -105,12 +132,12 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
   <h2>まとめ——設備投資の予定があるなら、セットで検討を</h2>
   <p>経営力向上計画は、派手さのない制度です。でも、設備投資・融資・補助金と組み合わせたとき、静かに効いてきます。機械の導入や事業承継など、会社が動く予定が見えているなら、その動きの前に、一度検討してみてください。例によって、合言葉は「決める前に」です。</p>
 
-  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、個別の認定可否や優遇措置の適用を保証するものではありません。支援措置の内容・要件は法改正や年度により変わります。最新の内容は必ず中小企業庁など公式の手引きでご確認ください。</div>
+  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、個別の認定可否や優遇措置の適用を保証するものではありません。支援措置の内容・要件は法改正や年度により変わります。最新の内容は必ず中小企業庁など公式の手引きでご確認ください。<br>公式ページ（2026年12月31日にリンク先を確認）：<a href="https://www.chusho.meti.go.jp/keiei/kyoka/index.html" rel="noopener" style="color:inherit;text-decoration:underline">中小企業庁「経営力向上支援」</a></div>
 
   <div class="cta-box">
     <span class="cta-label">無料プレゼント</span>
     <h3>製造業・建設業のための<br><em>補助金助成金30選</em>（書籍版）を無料配布中</h3>
-    <p>経営力向上計画と組み合わせて検討したい補助金・助成金を、設備投資・賃上げ・人材の4カテゴリから30本厳選して一冊にまとめました。</p>
+    <p>経営力向上計画と組み合わせて検討したい補助金・助成金を、設備投資、建設業向け、製造業向け、賃上げ・人材の4カテゴリから30本厳選して一冊にまとめました。</p>
     <a class="cta-btn" href="../index.html#final-cta">無料で受け取る
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
     </a>

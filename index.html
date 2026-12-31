@@ -14,7 +14,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>加古川の行政書士 山本利安事務所｜建設業許可・補助金・AI相談</title>
-<meta name="description" content="加古川・姫路の小さな会社の相談先です。建設業許可、補助金と融資、外国人雇用、AIの社内ルール作りと研修を、行政書士が担当します。初回のご相談は無料です。">
+<meta name="description" content="加古川・姫路の行政書士 山本利安事務所です。許可も補助金も、社長が自分で決められるように説明します。建設業許可、補助金と融資、外国人雇用、AIの社内ルール作りと研修を担当します。初回のご相談は無料です。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
@@ -455,12 +455,49 @@ section[id],article[id]{scroll-margin-top:72px}
 .contact .hours{font-size:.9375rem;color:#444;margin-bottom:1.5rem}
 @media(max-width:900px){.top-hero{grid-template-columns:1fr;gap:2rem}.hero-photo{display:grid;grid-template-columns:104px 1fr;gap:1rem;align-items:center}.hero-photo figcaption{margin-top:0}}
 @media(max-width:768px){.four-stats{grid-template-columns:1fr 1fr}.pillars,.ai-why,.flow3,.office{grid-template-columns:1fr}.pillar{padding:1.4rem 1.25rem}.ai-steps{padding:.25rem 1.25rem}.ai-steps li{grid-template-columns:2rem 1fr}.ai-steps p{grid-column:1/-1}.top-hero .btn{width:100%;justify-content:center}.nav-links a.nav-cta{border-radius:0;padding:1rem var(--gutter)}}
+
+/* ===== 2026-12-31 最初の画面の作り直し ===== */
+.top-hero{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"head photo" "body photo";column-gap:2rem;row-gap:0;align-items:start}
+.hero-head{grid-area:head;align-self:end}
+.hero-body{grid-area:body}
+.top-hero .hero-photo{grid-area:photo;display:block;align-self:center;margin:0}
+.top-hero .hero-photo img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.top-hero .hero-photo figcaption{margin-top:.7rem}
+.hero-kicker{font-size:.875rem;font-weight:700;color:#7d5816;letter-spacing:.04em;margin-bottom:.6rem}
+.hero-kicker .sep,.hero-area .sep{color:var(--brass);margin:0 .3em}
+.top-hero h1{font-size:clamp(1.7rem,3vw,2.35rem);line-height:1.5;margin-bottom:1.1rem}
+.top-hero .hero-sub{margin-bottom:1rem;color:#333}
+.hero-area{font-size:.8rem;font-weight:500;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:8px;padding:.55rem .8rem;margin-bottom:1.4rem;line-height:1.7;display:inline-block}
+.hero-stats{display:grid;grid-template-columns:repeat(4,auto);gap:.5rem 1.75rem;justify-content:start;margin-top:1.5rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.hero-stats .stat-num{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.2}
+.hero-stats .stat-label{font-size:.75rem;color:#5f5f5f;margin-top:.1rem}
+.hero-stats-note{font-size:.75rem;color:#5f5f5f;line-height:1.7;margin-top:.7rem;max-width:640px}
+.area-tag{display:inline-block;font-size:.75rem;font-weight:700;color:#7d5816;background:rgba(158,111,28,.1);border-radius:4px;padding:.15rem .55rem;margin:.1rem 0 .6rem}
+.short-list{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem .6rem;justify-content:center;margin:1.25rem auto 0;padding:0;max-width:760px}
+.short-list li{font-size:.875rem;font-weight:500;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem}
+.movement .tx-links a{color:#E8C87A}
+.fixed-tel{display:none}
+@media(max-width:960px){
+  .top-hero{grid-template-columns:1fr;grid-template-areas:"head" "photo" "body";row-gap:1.1rem}
+  .hero-head{align-self:start}
+  .top-hero h1{font-size:clamp(1.25rem,6.6vw,2.4rem);margin-bottom:0}
+  .top-hero .hero-photo{display:block;max-width:420px}
+  .top-hero .hero-photo img{aspect-ratio:4/3;object-position:50% 25%}
+  .hero-area{display:block}
+  .hero-area .sep{display:none}
+  .hero-area .area-a,.hero-area .area-b{display:block}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.9rem 1rem}
+}
+@media(max-width:768px){
+  .fixed-tel{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:1100;align-items:center;justify-content:center;background:var(--navy);color:#fff;font-weight:700;font-size:1rem;padding:.95rem 1rem calc(.95rem + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 14px rgba(0,0,0,.2)}
+  body{padding-bottom:calc(58px + env(safe-area-inset-bottom,0px))}
+}
 </style>
 <link rel="canonical" href="https://riekikoujyou.com/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "@id": "https://riekikoujyou.com/kensetsu/#org", "name": "行政書士 山本利安事務所", "url": "https://riekikoujyou.com/gyomu/", "telephone": "+81-79-451-7325", "faxNumber": "+81-79-451-7325", "email": "sougyousoudan512@gmail.com", "foundingDate": "2019-05", "image": "https://riekikoujyou.com/kensetsu/yamamoto-toshiyasu.jpg", "address": {"@type": "PostalAddress", "postalCode": "675-0017", "addressRegion": "兵庫県", "addressLocality": "加古川市", "streetAddress": "野口町良野609-1 2F", "addressCountry": "JP"}, "geo": {"@type": "GeoCoordinates", "latitude": 34.7537422, "longitude": 134.8461689}, "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJ-zU6w2HZVDURQ8yw0RVq9KY", "openingHours": ["Mo-Fr 09:00-18:00", "Su 13:00-17:00"], "areaServed": ["加古川市", "高砂市", "姫路市", "明石市", "神戸市", "兵庫県"], "sameAs": ["https://riekikoujyou.com/", "https://riekikoujyou.com/kensetsu/", "https://yamamoto-office.manus.space/"], "knowsAbout": ["建設業許可", "一般貨物自動車運送事業の許可", "産業廃棄物収集運搬業の許可", "障害福祉サービスの指定申請", "相続手続き", "遺言書", "在留資格", "補助金申請", "創業融資", "AIの社内ルール作り", "AIの使い方の研修"], "founder": {"@type": "Person", "name": "山本 利安", "alternateName": "Toshiyasu Yamamoto", "jobTitle": "行政書士", "identifier": "行政書士登録番号 第18302544号", "memberOf": {"@type": "Organization", "name": "兵庫県行政書士会"}, "image": "https://riekikoujyou.com/kensetsu/yamamoto-toshiyasu.jpg", "worksFor": {"@id": "https://riekikoujyou.com/kensetsu/#org"}, "url": "https://riekikoujyou.com/kensetsu/about.html"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "行政書士 山本利安事務所", "alternateName": "脱・情弱経営", "url": "https://riekikoujyou.com/", "publisher": {"@id": "https://riekikoujyou.com/kensetsu/#org"}}</script>
 <meta property="og:title" content="加古川の行政書士 山本利安事務所｜建設業許可・補助金・AI相談">
-<meta property="og:description" content="加古川・姫路の小さな会社の相談先です。建設業許可、補助金と融資、外国人雇用、AIの社内ルール作りと研修を、行政書士が担当します。初回のご相談は無料です。">
+<meta property="og:description" content="加古川・姫路の行政書士 山本利安事務所です。許可も補助金も、社長が自分で決められるように説明します。建設業許可、補助金と融資、外国人雇用、AIの社内ルール作りと研修を担当します。初回のご相談は無料です。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://riekikoujyou.com/">
 <meta property="og:image" content="https://riekikoujyou.com/kensetsu/yamamoto-toshiyasu.jpg">
@@ -492,19 +529,30 @@ section[id],article[id]{scroll-margin-top:72px}
 <!-- ===== 最初の画面 ===== -->
 <section class="hero" id="optin">
   <div class="wrap top-hero">
-    <div>
-      <h1><span class="lead4">許可、お金、人、AI。</span><span class="nb">会社の悩みを相談できる</span><span class="nb">行政書士事務所</span></h1>
-      <p class="hero-sub">加古川・姫路の、小さな会社の社長のための相談先です。工事会社の許可から、補助金、外国人の雇用、AIのルール作りまで、行政書士の山本利安が担当します。</p>
-      <div class="hero-buttons">
-        <a href="tel:0794517325" class="btn btn-primary">電話で相談する（079-451-7325）</a>
-        <a href="#soudan" class="btn btn-secondary">相談できることを見る</a>
-      </div>
-      <p class="hero-tel-note"><span class="nb">初回のご相談は無料です。</span><span class="nb">月〜金 9:00〜18:00、日 13:00〜17:00</span></p>
+    <div class="hero-head">
+      <p class="hero-kicker"><span class="nb">加古川の行政書士事務所</span><span class="sep">｜</span><span class="nb">許可・お金・人・AI</span></p>
+      <h1><span class="nb">いわれるがまま払う経営を、</span><span class="nb">終わりにしませんか。</span></h1>
     </div>
     <figure class="hero-photo">
       <img src="kensetsu/yamamoto-toshiyasu.jpg" alt="行政書士 山本利安" width="480" height="480">
       <figcaption><strong>行政書士 山本 利安</strong><br>兵庫県行政書士会 所属<br>認定経営革新等支援機関</figcaption>
     </figure>
+    <div class="hero-body">
+      <p class="hero-sub"><span class="nb">許可も補助金も、</span><span class="nb">社長が自分で決められるように</span><span class="nb">説明します。</span><br><span class="nb">社長の相談相手、</span><span class="nb">行政書士の山本利安です。</span></p>
+      <p class="hero-area"><span class="area-a"><span class="nb">補助金とAIの相談は、</span><span class="nb">オンラインで全国対応</span></span><span class="sep">｜</span><span class="area-b"><span class="nb">許可や在留資格は、</span><span class="nb">加古川・姫路の近隣で</span><span class="nb">面談して対応</span></span></p>
+      <div class="hero-buttons">
+        <a href="tel:0794517325" class="btn btn-primary">電話で相談する（079-451-7325）</a>
+        <a href="#soudan" class="btn btn-secondary">相談できることを見る</a>
+      </div>
+      <p class="hero-tel-note"><span class="nb">初回のご相談は無料です。</span><span class="nb">月〜金 9:00〜18:00、日 13:00〜17:00</span></p>
+      <div class="hero-stats" aria-label="実績（2019年5月〜2026年11月）">
+        <div><div class="stat-num">698<span class="unit">件</span></div><div class="stat-label">ご相談・支援</div></div>
+      <div><div class="stat-num">300<span class="unit">社以上</span></div><div class="stat-label">ご相談・支援した会社</div></div>
+      <div><div class="stat-num">58<span class="unit">件</span></div><div class="stat-label">補助金の採択件数</div></div>
+      <div><div class="stat-num">約8<span class="unit">割</span></div><div class="stat-label">補助金の採択率</div></div>
+      </div>
+      <p class="hero-stats-note">※2019年5月の開業から2026年11月までの累計です。698件と300社以上は、ご相談だけの案件・会社を含みます。<br>採択件数は、申請を最初から最後まで担当し、採択された件数です。採択率は、一部だけ支援した申請を含む割合で、時期・制度により異なります。</p>
+    </div>
   </div>
 </section>
 
@@ -522,29 +570,29 @@ section[id],article[id]{scroll-margin-top:72px}
     <h2 class="section-title">相談できること</h2>
     <div class="pillars">
       <article class="pillar" id="kyoka">
-        <h3>許可</h3>
+        <h3>許可</h3><p class="area-tag">近隣で面談して対応</p>
         <ul class="cases"><li>元請から許可を求められた</li><li>決算変更届を出していない</li></ul>
         <p>建設業許可を中心に、運送業と産業廃棄物の許可も扱います。</p>
         <p class="fee">建設業許可（新規）60,000円〜<small>税別。電気工事業だけの場合の額です。そのほかの業種は90,000円〜。県の手数料は別にかかります。</small></p>
         <div class="links"><a href="kensetsu/">建設業許可を見る</a><a href="kensetsu/shindan.html">許可の見込みを診断する</a><a href="gyomu/unso.html">運送業</a><a href="gyomu/sanpai.html">産業廃棄物</a></div>
       </article>
       <article class="pillar" id="okane">
-        <h3>お金</h3>
+        <h3>お金</h3><p class="area-tag">オンラインで全国対応</p>
         <ul class="cases"><li>機械を買いたい</li><li>店を改装したい</li><li>資金を借りたい</li></ul>
         <p>補助金の申請と、創業融資の計画書作りを支援します。補助金の多くは、買う前の申請が必要です。契約や発注の前にご相談ください。</p>
         <p class="fee">持続化補助金 着手金60,000円＋成功報酬10%<small>税別。ほかの補助金と創業融資は、<a href="gyomu/" style="text-decoration:underline">業務一覧</a>に目安を載せています。</small></p>
         <div class="links"><a href="kensetsu/hojokin.html">建設業者が使える補助金一覧</a><a href="jizokuka/">持続化補助金</a><a href="shoryokuka/">省力化投資補助金</a><a href="shinmono/">新事業進出・ものづくり補助金</a><a href="digital/">AX実装・デジタル化投資補助金</a><a href="ma/">M&amp;A・事業承継補助金</a><a href="kasoku/">成長加速化補助金</a><a href="gotech/">Go-Tech事業</a></div>
       </article>
       <article class="pillar" id="hito">
-        <h3>人</h3>
+        <h3>人</h3><p class="area-tag">在留資格は、近隣で面談して対応</p>
         <ul class="cases"><li>外国人を雇いたい</li><li>採用や賃上げに使える制度を知りたい</li></ul>
-        <p>在留資格の確認と、変更・更新の申請を担当します。採用や賃上げに使える助成金は、制度の内容を説明します。</p>
+        <p>在留期間の更新と、在留資格の変更の申請を担当します。雇う前の在留資格の確認もお受けします。採用や賃上げに使える助成金は、制度の内容を説明します。</p>
         <p class="fee">在留資格の申請 100,000円〜<small>税別</small></p>
         <div class="links"><a href="gyomu/gaikokujin.html">外国人雇用と在留資格</a><a href="補助金助成金30選_製造業建設業_2026年度版.html">補助金・助成金30選</a></div>
         <p class="note">※助成金の申請手続きの代行は、社会保険労務士の業務です。</p>
       </article>
       <article class="pillar">
-        <h3>AI</h3>
+        <h3>AI</h3><p class="area-tag">オンラインで全国対応</p>
         <ul class="cases"><li>社員がAIに何を入力しているか、分からない</li><li>AIを仕事に使いたい</li></ul>
         <p>AIの社内ルール作り、使い方の研修、書類作りの効率化を支援します。</p>
         <p class="fee">お見積り<small>内容を聞いてから、金額をお伝えします。</small></p>
@@ -575,102 +623,18 @@ section[id],article[id]{scroll-margin-top:72px}
 </section>
 
 <section id="usecases">
+  <span id="ladder"></span><span id="strategy"></span>
   <div class="wrap">
     <h2 class="section-title">補助金・助成金を使える6つの場面</h2>
-      <p class="lead-line">「いつかやりたい」を、前倒しできます。</p>
-    <p class="section-body">補助金・助成金は、何か特別なことをするためのお金ではありません。設備の入れ替え、人の採用、ITの導入——もともと予定していた経営の動きに合わせて使うものです。たとえば、こんな場面で活用できる場合があります。</p>
-    <div class="usecase-cards">
-      <div class="usecase-card"><h3>設備投資・機械の更新</h3><p>人手不足を補う機械の導入は、省力化投資補助金が候補です。新しい製品を作るための設備は、新事業進出・ものづくり補助金が候補です。今の製品を同じように作るための入れ替えは、新事業進出・ものづくり補助金の対象外です。</p><p class="usecase-link"><a href="shoryokuka/">省力化投資補助金の内容と診断</a><br><a href="shinmono/">新事業進出・ものづくり補助金の内容と診断</a><br><a href="kasoku/">成長加速化補助金の内容と診断</a></p></div>
-      <div class="usecase-card"><h3>採用・人材確保</h3><p>人を雇うとき、雇用形態を見直すときは、助成金を確認するタイミングです。雇用関係の助成金は、要件を満たしていれば受給につながる場合があります。</p></div>
-      <div class="usecase-card"><h3>IT導入・業務のデジタル化</h3><p>会計ソフト・受発注システム・勤怠管理などの導入には、デジタル化・AI導入補助金（旧IT導入補助金）という選択肢があります。紙とエクセルの管理から抜け出すきっかけになります。</p><p class="usecase-link"><a href="digital/">令和9年度の新しい名前と内容、診断</a></p></div>
-      <div class="usecase-card"><h3>賃上げ・処遇改善</h3><p>賃上げを予定しているなら、その前に使える制度がないか確認する価値があります。賃上げを要件のひとつとする補助金・助成金は少なくありません。</p></div>
-      <div class="usecase-card"><h3>販路開拓・広告宣伝</h3><p>新しい客層に向けたチラシ・ホームページ・展示会出展など。小規模事業者持続化補助金は、こうした販路開拓の取り組みが対象になる場合があります。</p><p class="usecase-link"><a href="jizokuka/">持続化補助金の内容と料金</a><br><a href="jizokuka/#shindan">自分が対象になるか診断する</a></p></div>
-      <div class="usecase-card"><h3>新事業・事業承継</h3><p>新しい事業の立ち上げや、代替わりのタイミングも制度活用の場面です。創業期に使える補助金や、事業承継に関する支援策も用意されています。</p><p class="usecase-link"><a href="ma/">M&amp;A・事業承継補助金の内容と診断</a><br><a href="gotech/">研究開発に使えるGo-Tech事業</a></p></div>
-    </div>
+    <p class="section-body" style="margin-left:auto;margin-right:auto">補助金・助成金は、もともと予定していた経営の動きに合わせて使うものです。補助金の相談は、買う前・決める前にお受けします。</p>
+    <ul class="short-list"><li>設備投資・機械の更新</li><li>採用・人材確保</li><li>IT導入・業務のデジタル化</li><li>賃上げ・処遇改善</li><li>販路開拓・広告宣伝</li><li>新事業・事業承継</li></ul>
+    <div class="tx-links"><a href="hojokin/#usecases">6つの場面をくわしく見る</a><a href="hojokin/#ladder">補助金の相談は、買う前・決める前に</a><a href="hojokin/#strategy">補助金を見送る3つの思い込みと、その答え</a></div>
   </div>
 </section>
 
-<section id="ladder" class="offer">
-  <div class="wrap">
-    <h2 class="section-title">補助金の相談は、買う前・決める前に</h2>
-      <p class="lead-line">なぜ「使う」だけで、同じ一手がまるで違う結果になるのか。</p>
-    <p class="section-body">補助金は「もらえるお金」ではありません。経営の一手に組み込むことで、売上を伸ばすのと同じ——あるいはそれ以上の効果を生む手段です。新しい顧客を探すより、すでにやろうとしていることに紐づけて取りにいくほうが、ずっと現実的です。</p>
-    <div class="math-cards">
-      <div class="math-card"><strong>利益率10%の会社</strong>にとって、補助金100万円は<span class="math-em">売上1,000万円に匹敵</span>します。</div>
-      <div class="math-card"><strong>利益率5%の会社</strong>なら、補助金100万円は<span class="math-em">売上2,000万円に匹敵</span>します。</div>
-    </div>
 
-    <p class="eyebrow" style="margin-top:3.2rem">3つのチェックポイント</p>
-    <h3 class="section-title" style="font-size:1.25rem">一つでも「はい」なら、補助金を検討する時期です。使えるかどうかは、公募要領の条件で決まります。</h3>
-    <div class="check-list">
-      <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>来期、賃上げの予定はありますか？</div>
-      <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>これから、人を採用しますか？</div>
-      <div class="check-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>設備や機械を、買う予定はありますか？</div>
-    </div>
-    <p class="section-body" style="margin-top:1rem">大事なのは「対象かどうか」ではなく、「買う前・上げる前に、気づけるかどうか」です。</p>
 
-    <p class="eyebrow" style="margin-top:3.2rem">相談するタイミング</p>
-    <h3 class="section-title" style="font-size:1.25rem">補助金は「種類」ではなく「順番」で決まります。</h3>
-    <p class="section-body">多くの方が「どの補助金が使えるか」を先に調べます。でも本当に大事なのは、正しい順番で動くことです。「決めてから相談する」のではなく「決める前に相談する」。早すぎるくらいで、ちょうどいいのです。</p>
-    <div class="order-row">
-      <span class="order-step"><em>01</em>予定が頭に浮かぶ</span><span class="order-arrow">→</span>
-      <span class="order-step hot"><em>02</em>相談する</span><span class="order-arrow">→</span>
-      <span class="order-step"><em>03</em>制度を探す</span><span class="order-arrow">→</span>
-      <span class="order-step"><em>04</em>計画を立てる</span><span class="order-arrow">→</span>
-      <span class="order-step"><em>05</em>申請</span><span class="order-arrow">→</span>
-      <span class="order-step"><em>06</em>発注</span>
-    </div>
-  </div>
-</section>
 
-<section id="strategy">
-  <div class="wrap">
-    <div>
-      <h2 class="section-title">補助金を見送る3つの思い込みと、その答え</h2>
-      <p class="lead-line">「誰が」「何を」実現するのを助けるか。</p>
-      <p class="section-body">自分の判断・思い・タイミングで、資金調達の決断ができる経営者になる。それを助けることが、わたしたちの役割です。多くの経営者が補助金を見送る理由は、能力でもやる気でもありません。三つの「思い込み」です。わたしたちは、その壁を一つずつ壊します。</p>
-      <div class="wall-cards">
-        <div class="wall-card">
-          <span class="wall-label">壁 1：手段への疑い</span>
-          <h3>手段そのものを疑ってしまう</h3>
-          <div class="wall-belief">「めんどうで複雑で、わからない」</div>
-          <p>準備を仕組み化すれば、負担は大幅に減ります。見るべきは賃上げ・設備・採用の三点だけ。全部を理解しようとするから途方に暮れるのです。三点に絞れば、道はシンプルになります。</p>
-          <div class="wall-answer">見るのは三点だけでいい。</div>
-        </div>
-        <div class="wall-card">
-          <span class="wall-label">壁 2：自分への疑い</span>
-          <h3>自分の力を過小評価してしまう</h3>
-          <div class="wall-belief">「専門知識がない、時間がないから自分には無理」</div>
-          <p>伴走支援と仕組み化で、未経験から採択に至った事例は数多くあります。計画の中身は、申請者ご自身に考えていただきます。当事務所は、聞き取り、助言、文章の整理、書類の確認を担当します。</p>
-          <div class="wall-answer">分からない所を、そのまま聞ける場所。</div>
-        </div>
-        <div class="wall-card">
-          <span class="wall-label">壁 3：環境のせい</span>
-          <h3>外部の声に足を止められてしまう</h3>
-          <div class="wall-belief">「専門家に否定された」「うちは規模が足りない」</div>
-          <p>否定の理由を確かめると、実は的外れなことが少なくありません。制度は毎年広がっています。規模が小さいほど、補助金一回の重みは大きい。小さいことは、見送る理由になりません。</p>
-          <div class="wall-answer">小さいことは、使うべき理由になる。</div>
-        </div>
-      </div>
-
-      <p class="eyebrow" style="margin-top:3.2rem">三つの秘訣</p>
-      <h3 class="section-title" style="font-size:1.25rem">本業に専念しながら、資金を得続けるために。</h3>
-      <div class="secret-list">
-        <div class="secret-item"><span class="secret-num">1</span><div><h3>見るのは三点だけ</h3><p>賃上げ・設備・採用。この三つだけを見張ってください。制度を全部覚える必要はありません。</p></div></div>
-        <div class="secret-item"><span class="secret-num">2</span><div><h3>書類の準備を支える</h3><p>本業の手を止めずに進められるよう、書類の準備を支えます。電子申請の方法は、制度ごとの決まりに従います。多くの制度では、申請者ご自身のGビズIDで申請していただきます。当事務所は、必要書類の確認と、画面操作のご案内をします。</p></div></div>
-        <div class="secret-item"><span class="secret-num">3</span><div><h3>タイミングを逃さない</h3><p>「決めてから」ではなく「決める前に」相談する。早すぎるくらいで、ちょうどいいのです。</p></div></div>
-      </div>
-
-      <p class="eyebrow" style="margin-top:3.2rem">ご相談の流れ</p>
-      <h3 class="section-title" style="font-size:1.25rem">相談のとき、わたしが聞くのは二つだけです。</h3>
-      <div class="secret-list">
-        <div class="secret-item"><span class="secret-num">Q1</span><div><h3>これから、何をしようとしていますか？</h3><p>あなたの予定の中に、補助金を使える瞬間が隠れています。</p></div></div>
-        <div class="secret-item"><span class="secret-num">Q2</span><div><h3>それは、いつ頃の予定ですか？</h3><p>相談のタイミングがすべてを決めます。まだ迷っている段階の相談が、いちばん価値があります。</p></div></div>
-      </div>
-      <p class="section-body" style="margin-top:1.2rem">準備するものは何もありません。あなたの「これからの予定」だけ聞かせてください。</p>
-    </div>
-  </div>
-</section>
 
 <!-- ===== ご依頼までの手順 ===== -->
 <section id="nagare" class="offer">
@@ -817,7 +781,7 @@ section[id],article[id]{scroll-margin-top:72px}
         <tr><th scope="row">代表</th><td>行政書士 山本 利安<br>登録番号 第18302544号（兵庫県行政書士会）</td></tr>
         <tr><th scope="row">認定</th><td>認定経営革新等支援機関</td></tr>
         <tr><th scope="row">所在地</th><td>〒675-0017<br>兵庫県加古川市野口町良野609-1 2F</td></tr>
-        <tr><th scope="row">対応地域</th><td>加古川市・高砂市・姫路市・明石市・神戸市ほか兵庫県全域（オンラインで全国対応）</td></tr>
+        <tr><th scope="row">対応地域</th><td>許可・相続・在留資格：加古川市・高砂市・姫路市・明石市・神戸市ほか兵庫県全域（近隣で面談して対応）<br>補助金・資金調達・AI：オンラインで全国対応</td></tr>
       </table>
       <div class="tx-links"><a href="about.html">わたしについて（くわしく）</a><a href="kensetsu/about.html">事務所と行政書士について</a><a href="products.html">補助金の支援の内容</a></div>
     </div>
@@ -826,40 +790,10 @@ section[id],article[id]{scroll-margin-top:72px}
 
 <section class="movement" id="movement">
   <div class="wrap">
-    <div>
-      <h2 class="section-title">わたしたちの想い</h2>
-      <p class="lead-line">いわれるがまま「課金」する経営から、決別する。</p>
-      <p class="manifesto">自分事で資金繰りを考え、自分の力で成長する中小企業を増やしていく。難しい仕組みと、それを作った側に振り回されるのではなく、自分の判断・思い・タイミングで動ける経営者を、一人でも多く。</p>
-      <div class="vs-grid">
-        <div class="vs-card us">
-          <h4>わたしたちが選ぶもの</h4>
-          <ul>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>自分事として資金調達を考える</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>納得の上で、必要な投資をする</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>対象かどうかは、調べてから決める</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>補助金は「使うもの」として計画に組み込む</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>毎年変わる制度を、専門家と一緒に追いかける</li>
-          </ul>
-        </div>
-        <div class="vs-card them">
-          <h4>決別するもの</h4>
-          <ul>
-            <li>・いわれるがまま丸投げする</li>
-            <li>・意味のわからない「課金」を続ける</li>
-            <li>・「うちなんて対象外だろう」と自分で線を引く</li>
-            <li>・補助金は「もらえたらラッキー」で終わらせる</li>
-            <li>・情報を古いまま更新しない</li>
-          </ul>
-        </div>
-      </div>
-      <p class="manifesto" style="margin-top:2.4rem">「もらうな、使え」——施しを受けるのではなく、道具として堂々と手に取る姿勢のことです。補助金は弱者の救済ではなく、前に進もうとする会社への投資です。それなのに、なぜこんなにも多くの会社が「もったいない」を放置しているのか。理由は三つの「ねじれ」にあります。</p>
-      <div class="nejire-cards">
-        <div class="nejire-card"><span class="nejire-num">1</span><h4>情報のねじれ</h4><p>制度は毎年変わるのに、一度「対象外」と判断した知識をずっと持ち続けてしまう。古い知識を更新しないまま信じ続けてしまいます。</p></div>
-        <div class="nejire-card"><span class="nejire-num">2</span><h4>タイミングのねじれ</h4><p>補助金は「買ったあと」では間に合いません。経営者が思い出すのは、たいてい設備を買ったあと、賃上げを決めたあと。順番が逆になっています。</p></div>
-        <div class="nejire-card"><span class="nejire-num">3</span><h4>心のねじれ</h4><p>「うちみたいな小さい会社が手を出すものじゃない」。この後ろめたさが、最初の一歩を止めます。正しい手順で正しい目的に使う限り、後ろめたさを感じる理由はありません。</p></div>
-      </div>
-      <div class="pull-quote" style="margin-top:2.6rem">資金調達、会社経営は自分次第。——この一言が腹に落ちた瞬間から、あなたの経営は変わり始めます。</div>
-    </div>
+    <h2 class="section-title">わたしたちの想い</h2>
+    <p class="lead-line">いわれるがまま「課金」する経営から、決別する。</p>
+    <p class="manifesto">自分事で資金繰りを考え、自分の力で成長する中小企業を増やしていく。難しい仕組みと、それを作った側に振り回されるのではなく、自分の判断・思い・タイミングで動ける経営者を、一人でも多く。</p>
+    <div class="tx-links"><a href="hojokin/#movement">わたしたちの想いを、全文で読む</a><a href="movement.html">想いのページを見る</a></div>
   </div>
 </section>
 
@@ -951,6 +885,7 @@ section[id],article[id]{scroll-margin-top:72px}
 </section>
 
 <!-- ===== Footer ===== -->
+<a class="fixed-tel" href="tel:0794517325">電話で相談する（079-451-7325）</a>
 <footer class="footer">
   <div class="wrap">
     <div class="footer-grid">
@@ -1000,7 +935,7 @@ section[id],article[id]{scroll-margin-top:72px}
         <h5>知る</h5>
         <ul>
           <li><a href="#about">事務所について</a></li>
-          <li><a href="#strategy">補助金を見送る3つの思い込み</a></li>
+          <li><a href="hojokin/#strategy">補助金を見送る3つの思い込み</a></li>
           <li><a href="#movement">わたしたちの想い</a></li>
           <li><a href="#proof">実績</a></li>
           <li><a href="#content">ブログ</a></li>

@@ -153,7 +153,7 @@
      "name": "いま申請できますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "2026年の公募に申請できます。通常枠とインボイス枠の最後の締切は、2027年1月7日17時です。セキュリティ対策推進枠は3月4日まで、レジ類型は1月15日から3月31日まで受け付けます。"
+      "text": "2026年の公募は、枠ごとに締切が違います。通常枠とインボイス枠の最後の締切は、2027年1月7日17時です。この日時を過ぎると、通常枠とインボイス枠には申請できません。セキュリティ対策推進枠は3月4日まで、レジ類型は1月15日から3月31日まで受け付けます。"
      }
     },
     {
@@ -244,8 +244,8 @@
 
 <style>
   :root{
-    --navy:#1b2a4a; --navy-2:#2a3d66; --gold:#a8741a; --gold-l:#f3ece0;
-    --bg:#faf8f4; --card:#ffffff; --text:#2b2b2b; --muted:#666; --line:#e6e0d6;
+    --navy:#1A2A4F; --navy-2:#2B3F70; --gold:#9E6F1C; --gold-l:#f3ece0;
+    --bg:#FBFAF7; --card:#ffffff; --text:#23272F; --muted:#666; --line:#E4E0D6;
   }
   *{box-sizing:border-box}
   body{margin:0;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;color:var(--text);background:var(--bg);line-height:1.85}
@@ -375,12 +375,39 @@
   gtag('js', new Date());
   gtag('config', 'AW-745599035', {'allow_enhanced_conversions': false});
 </script>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+header.site{position:static}
+</style>
 </head>
 <body>
 
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="../index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="../index.html#kyoka">許可</a><a href="../index.html#okane">お金</a><a href="../index.html#hito">人</a><a href="../index.html#ai">AI</a><a href="../gyomu/">料金</a><a href="../index.html#proof">実績</a><a href="../index.html#about">事務所について</a><a class="gh-cta" href="../index.html#contact">相談する</a></nav></div></div>
 <header class="site">
   <div class="wrap">
-    <a class="logo" href="https://riekikoujyou.com/">行政書士山本利安事務所</a>
+    <a class="logo" href="./">AX実装・デジタル化投資補助金</a>
     <nav>
       <a href="#overview">制度の要点</a>
       <a href="#shindan">対象者診断</a>
@@ -397,7 +424,7 @@
 <section class="hero">
   <div class="wrap">
     <span class="badge">令和9年度の概要を掲載（2026年12月30日更新）</span>
-    <p class="status">いま申請できるのは「デジタル化・AI導入補助金2026」です。通常枠とインボイス枠の最後の締切は、2027年1月7日17時です。</p>
+    <p class="status">受付中の公募は「デジタル化・AI導入補助金2026」です。通常枠とインボイス枠の最後の締切は、2027年1月7日17時です。この日時を過ぎると、通常枠とインボイス枠には申請できません。</p>
     <h1>AX実装・デジタル化投資補助金の活用サポート<br>兵庫・大阪・岡山／オンラインで全国対応</h1>
     <p>会計ソフト、AI、レジなどを入れる費用に使える補助金です。加古川市の行政書士・認定経営革新等支援機関が、枠の選び方と要件の確認をお手伝いします。</p>
     <ul class="trust">
@@ -418,7 +445,7 @@
     <div class="stats">
       <div><div class="num">20,255<small>万円</small></div><div class="label">掲載事例の採択額</div></div>
       <div><div class="num">58<small>件</small></div><div class="label">採択件数</div></div>
-      <div><div class="num">8<small>業種</small></div><div class="label">対応業種</div></div>
+      <div><div class="num">7<small>業種</small></div><div class="label">掲載事例の業種</div></div>
     </div>
     <p class="note">※この補助金だけの実績ではなく、扱った補助金の全体の数字です。採択件数は、申請を最初から最後まで担当し、採択された件数です（2019年5月の開業から2026年11月まで）。掲載事例の採択額は、<a href="../reviews.html">採択実績のページ</a>に載せている14件の合計です。</p>
   </div>
@@ -463,12 +490,12 @@
       <thead><tr><th scope="col">枠</th><th scope="col">補助額</th><th scope="col">補助率</th></tr></thead>
       <tbody>
       <tr><th scope="row">通常枠</th><td>5万円〜450万円</td><td>2分の1以内（最低賃金に近い事業者は3分の2以内）</td></tr>
-      <tr><th scope="row">インボイス対応類型</th><td>ソフト 350万円まで<br>パソコン・タブレットなど 10万円まで<br>レジ・券売機 20万円まで</td><td>ソフト 50万円までの部分 4分の3（小規模事業者5分の4）、超える部分 3分の2<br>機器 2分の1</td></tr>
+      <tr><th scope="row">インボイス対応類型</th><td>ソフト 会計・受発注・決済のうち1機能なら50万円まで、2機能以上なら350万円まで<br>パソコン・タブレットなど 10万円まで<br>レジ・券売機 20万円まで</td><td>ソフト 50万円までの部分 4分の3（小規模事業者5分の4）、超える部分 3分の2<br>機器 2分の1</td></tr>
       <tr><th scope="row">電子取引類型</th><td>350万円まで</td><td>中小企業 3分の2、大企業など 2分の1</td></tr>
       <tr><th scope="row">セキュリティ対策推進枠</th><td>5万円〜150万円</td><td>中小企業 2分の1、小規模事業者 3分の2</td></tr>
       </tbody>
     </table></div>
-    <p class="src">※2026年の内容です。令和9年度は変わる場合があります。通常枠で150万円以上を申請する場合は、賃上げが必須です。</p>
+    <p class="src">※2026年の内容です。令和9年度は変わる場合があります。通常枠で150万円以上を申請する場合は、賃上げと、4つ以上の業務工程に使えるソフトが必要です。IT導入補助金2022〜2025の交付決定を受けた会社は、150万円未満でも賃上げが必要です。</p>
     <p class="src">出典：中小企業庁「ミラサポplus」の<a href="https://mirasapo-plus.go.jp/wordpress/wp-content/uploads/2026/12/25183631/R9%E3%83%81%E3%83%A9%E3%82%B7_AX%E5%AE%9F%E8%A3%85%E3%83%BB%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E5%8C%96%E6%8A%95%E8%B3%87%E8%A3%9C%E5%8A%A9%E9%87%91.pdf" rel="noopener">令和9年度チラシ</a>、デジタル化・AI導入補助金2026の公募要領（<a href="https://it-shien.smrj.go.jp/pdf/it2026_kaitei_koubo_tsujyo.pdf" rel="noopener">通常枠</a>／<a href="https://it-shien.smrj.go.jp/pdf/it2026_kaitei_koubo_invoice.pdf" rel="noopener">インボイス対応類型</a>／<a href="https://it-shien.smrj.go.jp/pdf/it2026_koubo_smartregi.pdf" rel="noopener">スマートレジ類型</a>）、<a href="https://it-shien.smrj.go.jp/schedule/" rel="noopener">事業スケジュール</a>をもとに、当事務所が作成。申請の前に、最新の公募要領をご確認ください。</p>
     <h3 class="sub">国のAIの方針での位置づけ</h3>
     <p>政府の人工知能戦略本部は、2026年12月25日に、2030年に向けた国のAIの方針を決定しました。方針の別紙1は、「中小企業AX支援」として、この補助金を挙げています。中小企業の労働生産性を上げるために、AIを含むITツールの導入を支援する、という内容です。</p>
@@ -663,7 +690,7 @@
       </details>
       <details>
         <summary>いま申請できますか？</summary>
-        <p>2026年の公募に申請できます。通常枠とインボイス枠の最後の締切は、2027年1月7日17時です。セキュリティ対策推進枠は3月4日まで、レジ類型は1月15日から3月31日まで受け付けます。</p>
+        <p>2026年の公募は、枠ごとに締切が違います。通常枠とインボイス枠の最後の締切は、2027年1月7日17時です。この日時を過ぎると、通常枠とインボイス枠には申請できません。セキュリティ対策推進枠は3月4日まで、レジ類型は1月15日から3月31日まで受け付けます。</p>
       </details>
       <details>
         <summary>令和9年度の公募はいつ始まりますか？</summary>

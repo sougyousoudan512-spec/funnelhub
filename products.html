@@ -168,13 +168,47 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 .fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
 .fade-in.visible{opacity:1;transform:translateY(0)}
 </style>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+
+/* 2段目：そのページ用のメニュー（横に並べ、はみ出す分は横に送る） */
+.nav{position:static!important}
+.nav .hamburger{display:none!important}
+.nav .nav-inner{height:auto!important;min-height:48px;gap:.25rem 1.25rem;flex-wrap:wrap;padding-top:.35rem;padding-bottom:.35rem}
+.nav .nav-links{position:static!important;transform:none!important;opacity:1!important;pointer-events:auto!important;display:flex!important;flex-direction:row!important;flex-wrap:nowrap;gap:1.1rem!important;background:transparent!important;border:0!important;width:auto;max-width:100%;overflow-x:auto}
+.nav .nav-links a{padding:.4rem 0!important;border:0!important;width:auto!important;display:inline-flex!important;align-items:center;gap:.25rem;white-space:nowrap}
+.nav .nav-brand{font-size:.95rem}
+</style>
 </head>
 <body>
 
 <!-- ===== Navigation ===== -->
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="index.html#kyoka">許可</a><a href="index.html#okane">お金</a><a href="index.html#hito">人</a><a href="index.html#ai">AI</a><a href="gyomu/">料金</a><a href="index.html#proof">実績</a><a href="index.html#about">事務所について</a><a class="gh-cta" href="index.html#contact">相談する</a></nav></div></div>
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-brand">脱・情弱経営<small>行政書士 山本利安</small></a>
+    <a href="index.html" class="nav-brand">プロダクト</a>
     <a href="index.html" class="nav-back">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block"><polyline points="15 18 9 12 15 6"/></svg>
       トップへ戻る
@@ -213,6 +247,12 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
             </div>
             <p><strong>利益率5%</strong>なら、補助金100万円は<strong>売上2,000万円に匹敵</strong>します。</p>
+          </div>
+          <div class="thinking-point">
+            <div class="tp-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
+            <p>補助金は、使った費用の一部を補うお金です。自己負担があり、入金は事業のあとです。</p>
           </div>
           <div class="thinking-point">
             <div class="tp-icon">
@@ -334,7 +374,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
         <ul class="ladder-list">
           <li>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            採択まで完全並走
+            申請までの計画づくりを支援（補助金には審査があり、採択を約束するものではありません）
           </li>
           <li>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
@@ -492,6 +532,7 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
             </button>
           </div>
           <p class="optin-note">※ 営業メールは送りません。いつでも解除できます。</p>
+          <p class="optin-note">いただいたメールアドレスは、資料の送付と、制度のお知らせに使います。くわしくは<a href="jizokuka/privacy.html" style="color:inherit;text-decoration:underline">プライバシーポリシー</a>をご覧ください。</p>
         </form>
       </div>
       <div class="optin-success" id="finalOptinSuccess">お申し込みを受け付けました。資料は、事務所からメールでお送りします。</div>

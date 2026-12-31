@@ -47,13 +47,40 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
 .cta-btn:hover{background:#7d5816;transform:translateY(-1px)}
 .site-footer{border-top:1px solid var(--line);padding:1.75rem clamp(1rem,4vw,2rem);text-align:center;font-size:.75rem;color:#aaa}
 </style>
+<style id="gh-css">
+/* ===== 全ページ共通の上部（トップページと同じ見た目） ===== */
+html{scroll-padding-top:76px}
+.gh{position:sticky;top:0;z-index:1000;background:rgba(251,250,247,.96);border-bottom:1px solid #E4E0D6;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;line-height:1.5;text-align:left}
+.gh *{box-sizing:border-box}
+.gh-in{position:relative;display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+.gh a{text-decoration:none}
+.gh-brand{font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:700;font-size:1.05rem;color:#1A2A4F;line-height:1.3;white-space:nowrap}
+.gh-brand small{display:block;font-family:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;font-size:.7rem;font-weight:500;color:#7d5816;letter-spacing:.06em}
+.gh-links{display:flex;gap:1.15rem;align-items:center;margin:0}
+.gh-links a{font-size:.8125rem;font-weight:500;color:#23272F;white-space:nowrap;margin:0;padding:0}
+.gh-links a:hover{color:#9E6F1C}
+.gh-links a.gh-cta{background:#1A2A4F;color:#fff;border-radius:6px;padding:.5rem 1rem;font-weight:700}
+.gh-t{position:absolute;width:1px;height:1px;opacity:0;margin:0;padding:0;pointer-events:none}
+.gh-burger{display:none;width:44px;height:44px;margin:0;padding:0;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.gh-burger span{display:block;width:22px;height:2px;background:#1A2A4F}
+@media(max-width:960px){
+  .gh-burger{display:flex}
+  .gh-t:focus-visible + .gh-burger{outline:2px solid #9E6F1C}
+  .gh-links{display:none;position:absolute;top:64px;left:0;right:0;background:#FBFAF7;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #E4E0D6;box-shadow:0 8px 16px rgba(0,0,0,.08)}
+  .gh-t:checked ~ .gh-links{display:flex}
+  .gh-links a{padding:1rem clamp(1rem,4vw,2.5rem);border-top:1px solid #E4E0D6;font-size:.9rem}
+  .gh-links a.gh-cta{border-radius:0;padding:1rem clamp(1rem,4vw,2.5rem)}
+}
+.topbar{position:static!important}
+</style>
 </head>
 <body>
 
+<div class="gh"><div class="gh-in"><a class="gh-brand" href="../index.html">行政書士 山本利安事務所<small>兵庫県加古川市</small></a><input type="checkbox" id="gh-t" class="gh-t" aria-label="メニューを開く"><label for="gh-t" class="gh-burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="gh-links" aria-label="全体のメニュー"><a href="../index.html#kyoka">許可</a><a href="../index.html#okane">お金</a><a href="../index.html#hito">人</a><a href="../index.html#ai">AI</a><a href="../gyomu/">料金</a><a href="../index.html#proof">実績</a><a href="../index.html#about">事務所について</a><a class="gh-cta" href="../index.html#contact">相談する</a></nav></div></div>
 <div class="topbar">
   <div class="topbar-inner">
     <a href="../index.html" class="back-link">← トップページに戻る</a>
-    <span class="topbar-brand">脱・情弱経営</span>
+    <a class="topbar-brand" href="index.html">ブログの一覧</a>
   </div>
 </div>
 
@@ -69,7 +96,7 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
   <h2>仕組み——給与を増やした分の一部が税額控除になる</h2>
   <p>賃上げ促進税制をひとことで言えば、「前の年度より従業員への給与支給額を一定割合以上増やした場合に、増やした額の一部を法人税額から差し引ける（税額控除）」という制度です。</p>
   <p>ポイントは「税額控除」であることです。経費が増えて課税所得が減る、という間接的な話ではなく、計算された税額そのものから差し引かれます。効き方が直接的なのです。</p>
-  <p>控除の割合は、給与の増加率や、後述する上乗せ要件を満たすかどうかで変わります。中小企業向けの枠では比較的高い控除率が用意される場合がありますが、具体的な率・要件は年度により変わります。目安として捉え、最新は公式の案内・公募要領でご確認ください。</p>
+  <p>控除の割合は、給与の増加率や、後述する上乗せ要件を満たすかどうかで変わります。中小企業向けの枠では比較的高い控除率が用意される場合がありますが、具体的な率・要件は年度により変わります。目安として捉え、最新は中小企業庁・国税庁の案内でご確認ください。</p>
 
   <h2>上乗せの仕組み——くるみん・えるぼし等の認定</h2>
   <p>この税制には、基本の控除に加えて「上乗せ」の仕組みが設けられる場合があります。たとえば次のようなものです。</p>
@@ -95,10 +122,10 @@ article li{font-size:.95rem;color:#444;line-height:1.75;margin-bottom:.5rem}
   <p>実務の進め方としては、期首、つまり事業年度の初めに顧問税理士へ「今年は賃上げ税制を意識したい」と一言伝えておくのがいちばん確実です。決算間際では打てる手が限られますが、期首なら昇給の設計から間に合います。この税制は法人だけでなく、青色申告の個人事業主が対象になる場合もあります。従業員を雇っている一人親方や個人の工場主の方も、対象になるかどうか一度確かめてみてください。</p>
 
   <h2>まとめ</h2>
-  <p>賃上げ促進税制は、給与を増やした会社の税負担を直接軽くする制度です。増加率の要件・控除率・繰越の仕組みは年度により変わります。最新は公式の公募要領・国税庁等の案内でご確認ください。</p>
+  <p>賃上げ促進税制は、給与を増やした会社の税負担を直接軽くする制度です。増加率の要件・控除率・繰越の仕組みは年度により変わります。最新は中小企業庁・国税庁の案内でご確認ください。</p>
   <p>大切なのは、賃上げを「コスト」とだけ捉えず、税制・助成金・補助金の加点まで含めた「設計できる投資」として扱うことです。昇給の辞令を出す前に、一度全体の絵を描く。その順番だけで、同じ賃上げでも会社に残るお金が変わってきます。</p>
 
-  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、税制の適用を保証するものではありません。要件・控除率・繰越の扱いは制度や年度により変わります。最新の内容は必ず公式の案内・公募要領でご確認ください。個別の税務判断は税理士にご相談ください。</div>
+  <div class="note">本記事は執筆時点の情報にもとづく一般的な解説であり、税制の適用を保証するものではありません。要件・控除率・繰越の扱いは制度や年度により変わります。最新の内容は必ず中小企業庁・国税庁の案内でご確認ください。個別の税務判断は税理士にご相談ください。<br>公式ページ（2026年12月31日にリンク先を確認）：<a href="https://www.chusho.meti.go.jp/zaimu/zeisei/syotokukakudai.html" rel="noopener" style="color:inherit;text-decoration:underline">中小企業庁「中小企業向け『賃上げ促進税制』」</a></div>
 
   <div class="cta-box">
     <span class="cta-label">無料プレゼント</span>
